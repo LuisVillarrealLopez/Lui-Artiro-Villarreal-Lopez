@@ -1,100 +1,129 @@
-# 👋 ¡Hola! Soy Luis Arturo Villarreal López
+<div align="center">
 
-## 💻 Full Stack Developer en formación
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:7F00FF&height=200&section=header&text=Hola,%20soy%20Luis%20Arturo&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
 
-Soy estudiante de Ingeniería en Desarrollo y Gestión de Software con interés en el desarrollo web, backend, frontend y la creación de sistemas modernos.
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+en+formaci%C3%B3n;Estudiante+de+Ingenier%C3%ADa+en+Software;Apasionado+por+el+desarrollo+web;PHP+%7C+Next.js+%7C+React+%7C+MySQL" alt="Typing SVG" />
+</a>
 
-Actualmente desarrollo proyectos utilizando PHP, CodeIgniter 4, Next.js, React y MySQL.
+<p align="center">
+  <i>Construyendo sistemas modernos, escalables y de alta calidad que resuelvan problemas reales.</i>
+</p>
+
+<p align="center">
+  <a href="https://github.com/LuisVillarrealLopez">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="mailto:villarrealopezgely@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
+
+</div>
 
 ---
 
-## 🚀 Tecnologías
+## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> Sobre mí
+
+<table>
+  <tr>
+    <td width="60%">
+      <p>🎓 Soy estudiante de <b>Ingeniería en Desarrollo y Gestión de Software</b>.</p>
+      <p>💻 Me especializo en el desarrollo <b>Full Stack</b>, creando soluciones completas desde la base de datos hasta la interfaz de usuario.</p>
+      <p>🚀 Actualmente desarrollo proyectos utilizando <b>PHP, CodeIgniter 4, Next.js, React y MySQL</b>.</p>
+      <p>📚 Estoy aprendiendo <b>Arquitectura de Software, APIs REST y Optimización de Bases de Datos</b>.</p>
+    </td>
+    <td width="40%" align="center">
+      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="250" alt="Coding gif"/>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🛠️ Mi Stack Tecnológico
+
+<div align="center">
+
+**Lenguajes & Frameworks**
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white)
-![Next JS](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next JS](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+
+**Base de Datos & Herramientas**
+
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
 
-### Lenguajes
-- PHP
-- JavaScript
-- SQL
-- HTML5
-- CSS3
-
-### Frameworks
-- CodeIgniter 4
-- Next.js
-- React
-- Tailwind CSS
-
-### Base de datos
-- MySQL
-
-### Herramientas
-- Git
-- GitHub
-- Visual Studio Code
-- Laragon
-- Postman
-- Unity
+</div>
 
 ---
 
-## 📂 Proyectos Destacados
+## 🚀 Proyectos Destacados
 
-### 🚜 Montacargas Admin
-Sistema de administración para un simulador de montacargas en Realidad Virtual.
-**Tecnologías:** PHP, CodeIgniter 4, MySQL, Next.js, React
-
-### 🍜 Faisán Wok
-Sistema para administrar pedidos, inventario, ventas y reportes.
-**Tecnologías:** PHP, MySQL, Tailwind CSS
-
-### 📦 A&D Hub
-Sistema para gestionar compras y pedidos.
-**Tecnologías:** PHP, MySQL
-
----
-
-## 📚 Actualmente aprendiendo
-- Arquitectura de Software
-- APIs REST
-- Optimización de Bases de Datos
-- Buenas Prácticas de Desarrollo
-
----
-
-## 🎯 Objetivo
-Mi objetivo es desarrollar software moderno, escalable y de alta calidad que resuelva problemas reales.
-
----
-
-## 📊 Estadísticas de GitHub 
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=LuisVillarrealLopez&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuisVillarrealLopez&layout=compact&langs_count=8&theme=tokyonight"/>
-</p>
-
----
-
-## 🔥 Racha de contribuciones
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=LuisVillarrealLopez&theme=tokyonight" />
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🚜 Montacargas Admin</h3>
+      <p>Sistema de administración para un simulador de montacargas en Realidad Virtual.</p>
+      <p>
+        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
+        <img src="https://img.shields.io/badge/CodeIgniter-EF4223?style=flat-square&logo=codeigniter&logoColor=white" />
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🍜 Faisán Wok</h3>
+      <p>Sistema para administrar pedidos, inventario, ventas y reportes.</p>
+      <p>
+        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📦 A&D Hub</h3>
+      <p>Sistema para gestionar compras y pedidos de manera eficiente.</p>
+      <p>
+        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+      </p>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <br>
+      <i>"El código es como el humor. Cuando tienes que explicarlo, es malo."</i>
+      <br><br>
+      <b>- Cory House</b>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 📫 Contacto
+## 📊 Estadísticas de GitHub
 
-[![GitHub](https://img.shields.io/badge/GitHub-LuisVillarrealLopez-181717?style=for-the-badge&logo=github)](https://github.com/LuisVillarrealLopez)
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=LuisVillarrealLopez&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuisVillarrealLopez&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
+</div>
 
-⭐ Gracias por visitar mi perfil.
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=LuisVillarrealLopez&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+</div>
+
+---
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:36BCF7&height=100&section=footer" width="100%" />
+</div>
