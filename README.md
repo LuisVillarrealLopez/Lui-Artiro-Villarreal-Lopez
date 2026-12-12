@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:7F00FF&height=200&section=header&text=Hola,%20soy%20Luis%20Arturo&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+en+formaci%C3%B3n;Estudiante+de+Ingenier%C3%ADa+en+Software;Apasionado+por+el+desarrollo+web;PHP+%7C+Next.js+%7C+React+%7C+MySQL" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Egresado+de+Ingenier%C3%ADa+en+Software;En+proceso+de+titulaci%C3%B3n;PHP+%7C+Next.js+%7C+React+%7C+MySQL" alt="Typing SVG" />
 </a>
 
 <p align="center">
@@ -28,10 +28,11 @@
 <table>
   <tr>
     <td width="60%">
-      <p>🎓 Soy estudiante de <b>Ingeniería en Desarrollo y Gestión de Software</b>.</p>
+      <p>🎓 Soy <b>Egresado de Ingeniería en Desarrollo y Gestión de Software</b>, actualmente en <b>proceso de titulación</b>.</p>
       <p>💻 Me especializo en el desarrollo <b>Full Stack</b>, creando soluciones completas desde la base de datos hasta la interfaz de usuario.</p>
-      <p>🚀 Actualmente desarrollo proyectos utilizando <b>PHP, CodeIgniter 4, Next.js, React y MySQL</b>.</p>
-      <p>📚 Estoy aprendiendo <b>Arquitectura de Software, APIs REST y Optimización de Bases de Datos</b>.</p>
+      <p>🚀 Desarrollo proyectos utilizando <b>PHP, CodeIgniter 4, Next.js, React y MySQL</b>.</p>
+      <p>📚 Actualmente fortaleciendo mis conocimientos en <b>Arquitectura de Software, APIs REST y Optimización de Bases de Datos</b>.</p>
+      <p>🎯 Busco mi primera oportunidad profesional para aportar mis habilidades y seguir creciendo en el sector tech.</p>
     </td>
     <td width="40%" align="center">
       <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="250" alt="Coding gif"/>
