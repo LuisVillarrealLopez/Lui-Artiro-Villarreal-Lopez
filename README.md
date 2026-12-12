@@ -12,10 +12,10 @@
 
 <p align="center">
   <a href="https://github.com/LuisVillarrealLopez">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   <a href="mailto:villarrealopezgely@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
 
@@ -24,6 +24,8 @@
 ---
 
 ## <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg> Sobre mí
+
+<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="220" style="margin-left: 20px;" alt="Coding gif"/>
 
 🎓 Egresado de **Ingeniería en Desarrollo y Gestión de Software**, actualmente en **proceso de titulación**.
 
@@ -35,17 +37,29 @@
 
 🎯 Buscando mi primera oportunidad profesional para aportar mis habilidades y seguir creciendo en el sector tech.
 
+<br clear="right"/>
+
 ---
 
 ## <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg> Stack Tecnológico
 
 **Lenguajes & Frameworks**
 
-`PHP` • `JavaScript` • `React` • `Next.js` • `CodeIgniter 4` • `Tailwind CSS`
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=flat-square&logo=codeigniter&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
 
 **Base de Datos & Herramientas**
 
-`MySQL` • `Git` • `GitHub` • `VS Code` • `Postman` • `Unity`
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
 
 ---
 
@@ -64,15 +78,15 @@
 
 ## <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg> Proyectos Destacados
 
-🛠️ **Montacargas Admin**
+**🛠️ Montacargas Admin**
 Sistema de administración para un simulador de montacargas en Realidad Virtual.
 `PHP` `CodeIgniter 4` `MySQL` `Next.js`
 
-🍜 **Faisán Wok**
+**🍜 Faisán Wok**
 Sistema para administrar pedidos, inventario, ventas y reportes.
 `PHP` `MySQL` `Tailwind CSS`
 
-📦 **A&D Hub**
+**📦 A&D Hub**
 Sistema para gestionar compras y pedidos de manera eficiente.
 `PHP` `MySQL`
 
