@@ -67,6 +67,37 @@
 
 ---
 
+## 📈 Mis Gráficas y Estadísticas
+
+### 📊 Resumen General y Lenguajes
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=LuisVillarrealLopez&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117" alt="Estadísticas de GitHub" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuisVillarrealLopez&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Lenguajes más usados" />
+</div>
+
+### 🔥 Racha de Contribuciones
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=LuisVillarrealLopez&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+</div>
+
+### 🎯 Gráfico de Radar (Habilidades)
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LuisVillarrealLopez&theme=tokyonight" alt="Resumen de perfil" width="100%" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=LuisVillarrealLopez&theme=tokyonight" alt="Repos por lenguaje" height="180em" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=LuisVillarrealLopez&theme=tokyonight" alt="Commits por lenguaje" height="180em" />
+</div>
+
+### 📅 Actividad y Commits
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=LuisVillarrealLopez&theme=tokyonight&utcOffset=-6" alt="Tiempo productivo" height="180em" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=LuisVillarrealLopez&theme=tokyonight" alt="Estadísticas" height="180em" />
+</div>
+
+---
+
 ## 🚀 Proyectos Destacados
 
 <table>
@@ -108,19 +139,6 @@
     </td>
   </tr>
 </table>
-
----
-
-## 📊 Estadísticas de GitHub
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=LuisVillarrealLopez&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuisVillarrealLopez&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=LuisVillarrealLopez&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
-</div>
 
 ---
 
