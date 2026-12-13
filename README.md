@@ -36,7 +36,8 @@
 <!-- SECCIÓN: Sobre Mí -->
 ## <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg> Perfil Profesional
 
-<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="220" style="margin-left: 20px; border-radius: 10px; border: 2px solid #B91C1C;" alt="Coding gif"/>
+<!-- GIF actualizado: Estilo Cyberpunk / Hacker -->
+<img align="right" src="https://media.giphy.com/media/bJm51DWNdtHoLUz6sB/giphy.gif" width="240" style="margin-left: 20px; border-radius: 10px; border: 2px solid #B91C1C;" alt="Cyberpunk Coding" />
 
 Egresado de **Ingeniería en Desarrollo y Gestión de Software** (Universidad Tecnológica de la Selva). Actualmente en proceso de titulación.
 
@@ -143,8 +144,9 @@ Egresado de **Ingeniería en Desarrollo y Gestión de Software** (Universidad Te
 <!-- SECCIÓN: Proyectos -->
 ## <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><line x1="10" y1="9" x2="8" y2="9"/></svg> Proyectos
 
+<!-- GIF actualizado: Estilo Matrix / Cyberpunk sutil -->
 <div align="center">
-  <img src="https://media.giphy.com/media/xT9IgzoKnwFNmISR8I/giphy.gif" width="180" alt="Laptop animada" />
+  <img src="https://media.giphy.com/media/fQxSstkhTbz803kylz/giphy.gif" width="200" alt="Neon Coding" style="border-radius: 10px; border: 1px solid #B91C1C;" />
 </div>
 
 **Faisán Wok — Sistema de gestión**
@@ -191,3 +193,7 @@ Certificación obtenida en 2025.
 <p align="center">
   <i>"No importa cuántas veces caigas, sino cuántas veces te levantas. El código y la vida son así."</i>
 </p>
+
+
+
+
