@@ -24,16 +24,21 @@
 
 ---
 
-<!-- SECCIÓN: Perfil (Texto técnico y directo) -->
+<!-- SECCIÓN: Perfil -->
 ## <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg> Perfil Profesional
+
+<!-- GIF de persona programando con puntitos (Particle / Cyberpunk) -->
+<img align="right" src="https://media.giphy.com/media/3oKIPnAiaMCws8nOsE/giphy.gif" width="220" style="margin-left: 20px; border-radius: 10px; border: 1px solid #B91C1C;" alt="Particle Coding" />
 
 **Full Stack Developer Junior** enfocado en construir arquitecturas limpias, APIs REST robustas y soluciones escalables. Egresado de **Ingeniería en Desarrollo y Gestión de Software** (Universidad Tecnológica de la Selva), actualmente en proceso de titulación.
 
 Trabajo tanto en la lógica pesada del backend como en la fluidez del frontend, integrando servicios y manteniendo un alto rendimiento bajo presión. Actualmente resido en **Rayón, Chiapas, México**.
 
-<br>
+<br clear="right"/>
 
-<!-- SECCIÓN: Experiencia (Estructura de lectura rápida) -->
+---
+
+<!-- SECCIÓN: Experiencia -->
 ## <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> Experiencia
 
 **Desarrollador Full Stack** | *Useller CS Creative IT Software Solutions*
@@ -52,7 +57,7 @@ Trabajo tanto en la lógica pesada del backend como en la fluidez del frontend, 
 
 ---
 
-<!-- SECCIÓN: Stack (Visual, separado por categorías) -->
+<!-- SECCIÓN: Stack -->
 ## <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg> Arsenal Tecnológico
 
 <div align="left">
@@ -77,7 +82,7 @@ Trabajo tanto en la lógica pesada del backend como en la fluidez del frontend, 
 
 ---
 
-<!-- SECCIÓN: Métricas (Centrado y simétrico) -->
+<!-- SECCIÓN: Métricas -->
 ## <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg> Métricas
 
 <div align="center">
@@ -91,7 +96,7 @@ Trabajo tanto en la lógica pesada del backend como en la fluidez del frontend, 
 
 ---
 
-<!-- SECCIÓN: Proyectos (Diseño de tarjetas sutiles) -->
+<!-- SECCIÓN: Proyectos -->
 ## <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg> Proyectos Destacados
 
 **Faisán Wok — Sistema de gestión**<br>
