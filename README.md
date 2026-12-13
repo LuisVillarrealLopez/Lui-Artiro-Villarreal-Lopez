@@ -70,13 +70,54 @@
 
 ---
 
-## 🚀 Lenguajes - Frameworks - Herramientas - Librerías - Espacio de trabajo 🚀
+## <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg> Stack Tecnológico
 
-<div align="center">
+### Lenguajes & Frameworks
 
-<img src="https://skillicons.dev/icons?i=php,laravel,js,react,nextjs,nodejs,flutter,kotlin,mysql,postgres,firebase,git,github,gitlab,vscode,linux,postman,vercel&theme=dark&perline=9" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=php" width="48" height="48" alt="PHP" />
+  <img src="https://skillicons.dev/icons?i=laravel" width="48" height="48" alt="Laravel" />
+  <img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" />
+  <img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" />
+  <img src="https://skillicons.dev/icons?i=nextjs" width="48" height="48" alt="Next.js" />
+  <img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js" />
+  <img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="Tailwind CSS" />
+</p>
 
-</div>
+### Desarrollo Móvil
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=flutter" width="48" height="48" alt="Flutter" />
+  <img src="https://skillicons.dev/icons?i=kotlin" width="48" height="48" alt="Kotlin" />
+  <img src="https://skillicons.dev/icons?i=androidstudio" width="48" height="48" alt="Android Studio" />
+  <img src="https://skillicons.dev/icons?i=firebase" width="48" height="48" alt="Firebase" />
+</p>
+
+### Bases de Datos & APIs
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" />
+  <img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL" />
+  <img src="https://skillicons.dev/icons?i=postman" width="48" height="48" alt="Postman" />
+</p>
+
+### Herramientas, Entornos y Despliegue
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" />
+  <img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" />
+  <img src="https://skillicons.dev/icons?i=gitlab" width="48" height="48" alt="GitLab" />
+  <img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VS Code" />
+  <img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux" />
+  <img src="https://skillicons.dev/icons?i=vercel" width="48" height="48" alt="Vercel" />
+</p>
+
+### Herramientas de IA para Desarrollo
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Kiro-FF9900?style=flat-square&logo=amazonaws&logoColor=white" alt="Kiro"/>
+  <img src="https://img.shields.io/badge/Devin-6C47FF?style=flat-square&logo=openai&logoColor=white" alt="Devin"/>
+</p>
 
 ---
 
