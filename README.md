@@ -17,9 +17,11 @@
   <a href="mailto:villarrealopezgely@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://www.linkedin.com/in/tu-linkedin">
+  <!-- Agrega aquí tu LinkedIn cuando lo tengas:
+  <a href="https://www.linkedin.com/in/TU-USUARIO">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
+  -->
 </p>
 
 </div>
@@ -40,7 +42,7 @@
 
 🎯 Me caracterizo por integrarme rápidamente a equipos de trabajo, cumplir con los tiempos de entrega y mantener un desempeño estable bajo presión.
 
-📫 **Ubicación:** Rayón, Chiapas, México · **Teléfono:** +52 919 143 1568
+📍 **Ubicación:** Rayón, Chiapas, México
 
 <br clear="right"/>
 
@@ -115,8 +117,8 @@
 ### Herramientas de IA para Desarrollo
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Kiro-FF9900?style=flat-square&logo=amazonaws&logoColor=white" alt="Kiro"/>
-  <img src="https://img.shields.io/badge/Devin-6C47FF?style=flat-square&logo=openai&logoColor=white" alt="Devin"/>
+  <img src="https://img.shields.io/badge/Kiro-FF9900?style=flat-square&logoColor=white" alt="Kiro"/>
+  <img src="https://img.shields.io/badge/Devin-6C47FF?style=flat-square&logoColor=white" alt="Devin"/>
 </p>
 
 ---
@@ -155,6 +157,12 @@ Aplicación móvil con integración de Firebase para la gestión de información
 **🌾 AgroSig — Aplicación móvil**
 Aplicación móvil orientada al sector agrícola, con funcionalidades implementadas en Flutter y servicios de Firebase.
 `Flutter` `Firebase`
+
+<!-- 
+  NOTA: Si alguno de estos proyectos tiene un repositorio público en tu GitHub,
+  puedes agregar el enlace debajo de la descripción correspondiente. Ejemplo:
+  🔗 [Ver repositorio](https://github.com/LuisVillarrealLopez/NOMBRE-DEL-REPO)
+-->
 
 ---
 
