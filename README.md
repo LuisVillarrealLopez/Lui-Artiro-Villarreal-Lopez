@@ -1,6 +1,5 @@
 <div align="center">
 
-<!-- HEADER -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=45&pause=1000&color=FFFFFF&center=true&vCenter=true&width=800&height=100&lines=Luis+Arturo+Villarreal+L%C3%B3pez" alt="Nombre" />
   
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=B91C1C&center=true&vCenter=true&width=800&height=50&lines=Full+Stack+Developer+%7C+Junior" alt="Rol" />
@@ -8,7 +7,7 @@
 <br>
 
 <p align="center">
-  <i>"Disciplina, código y paz mental. No se trata de ganar siempre, sino de mantenerse en pie."</i>
+  <i>Disciplina, código y aprendizaje continuo.</i>
 </p>
 
 <p align="center">
@@ -24,28 +23,24 @@
 
 ---
 
-<!-- SECCIÓN: Perfil -->
 ## <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg> Perfil Profesional
 
-<!-- GIF de programador con partículas (Verificado y estable) -->
-<img align="right" src="https://github.com/SP-XD/SP-XD/raw/main/images/dev-working_rounded.gif" width="220" style="margin-left: 20px; border-radius: 10px; border: 1px solid #B91C1C;" alt="Particle Coding" />
+**Full Stack Developer Junior** con experiencia práctica en desarrollo de aplicaciones web, APIs REST e integración de servicios. Egresado de Ingeniería en Desarrollo y Gestión de Software (Universidad Tecnológica de la Selva), actualmente en proceso de titulación.
 
-**Full Stack Developer Junior** enfocado en construir arquitecturas limpias, APIs REST robustas y soluciones escalables. Egresado de **Ingeniería en Desarrollo y Gestión de Software** (Universidad Tecnológica de la Selva), actualmente en proceso de titulación.
+He trabajado en entornos profesionales desarrollando backend con PHP/CodeIgniter 4 y Laravel, frontend con Next.js y Tailwind CSS, y gestión de bases de datos MySQL. Me adapto rápido a equipos de trabajo y mantengo un rendimiento estable bajo plazos ajustados.
 
-Trabajo tanto en la lógica pesada del backend como en la fluidez del frontend, integrando servicios y manteniendo un alto rendimiento bajo presión. Actualmente resido en **Rayón, Chiapas, México**.
-
-<br clear="right"/>
+📍 **Ubicación:** Rayón, Chiapas, México
 
 ---
 
-<!-- SECCIÓN: Experiencia -->
 ## <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> Experiencia
 
 **Desarrollador Full Stack** | *Useller CS Creative IT Software Solutions*
 `01/2026 – 04/2026 | Guadalajara, Jalisco`
-- Desarrollé una API REST con **PHP y CodeIgniter 4** para recibir información generada por un simulador de montacargas en Unity.
-- Implementé la lógica backend para procesar, gestionar y almacenar la información en **MySQL**.
-- Desarrollé el frontend con **Next.js y JavaScript**, organizando el código en una arquitectura modular.
+- Desarrollé una API REST con **PHP y CodeIgniter 4** para recibir información de un simulador de montacargas en Unity.
+- Implementé la lógica backend para procesar y almacenar datos en **MySQL**.
+- Desarrollé el frontend con **Next.js y JavaScript** para consultar y presentar la información del backend.
+- Organicé el frontend con arquitectura modular, separando servicios de comunicación con la API.
 - Colaboré en la integración de Unity, backend y frontend bajo plazos ajustados.
 
 **Desarrollador Full Stack** | *GIM — Grupo Inmobiliario Monterrey*
@@ -53,86 +48,73 @@ Trabajo tanto en la lógica pesada del backend como en la fluidez del frontend, 
 - Desarrollé un sistema web para la gestión y control del inventario del área de TI.
 - Implementé funcionalidades backend con **Laravel y Node.js**.
 - Construí interfaces web con **Tailwind CSS y Livewire**.
+- Implementé operaciones CRUD para administrar recursos tecnológicos.
 - Configuré el entorno de trabajo en **Pop!_OS (Linux)**.
 
 ---
 
-<!-- SECCIÓN: Stack (ESTA VEZ SÍ FUNCIONA) -->
-## <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg> Arsenal Tecnológico
+## <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg> Tecnologías
 
-<div align="left">
+**Backend**  
+<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,codeigniter" width="220" alt="Backend" />
 
-**Web & Backend**<br>
-<img src="https://skillicons.dev/icons?i=php,laravel,js,react,nextjs,nodejs,tailwind" width="300" alt="Web & Backend" />
+**Frontend**  
+<img src="https://skillicons.dev/icons?i=js,react,nextjs,tailwind,livewire" width="260" alt="Frontend" />
 
-**Desarrollo Móvil**<br>
-<img src="https://skillicons.dev/icons?i=flutter,kotlin,androidstudio,firebase" width="180" alt="Desarrollo Móvil" />
+**Desarrollo Móvil**  
+<img src="https://skillicons.dev/icons?i=flutter,kotlin,firebase" width="140" alt="Móvil" />
 
-**Datos & APIs**<br>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,postman" width="140" alt="Datos & APIs" />
+**Bases de Datos**  
+<img src="https://skillicons.dev/icons?i=mysql,postgres" width="100" alt="Bases de Datos" />
 
-**Entorno & Despliegue**<br>
-<img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,linux,vercel" width="260" alt="Entorno & Despliegue" />
-
-**Herramientas de IA**<br>
-<img src="https://img.shields.io/badge/Kiro-000000?style=flat-square&logoColor=white&labelColor=B91C1C" alt="Kiro"/>
-<img src="https://img.shields.io/badge/Devin-000000?style=flat-square&logoColor=white&labelColor=B91C1C" alt="Devin"/>
-
-</div>
+**Herramientas y Entornos**  
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,postman,vscode,linux,vercel" width="300" alt="Herramientas" />
 
 ---
 
-<!-- SECCIÓN: Métricas -->
-## <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg> Métricas
+## <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg> Proyectos
+
+<!-- ⚠️ IMPORTANTE: No pude verificar tus repositorios públicos. 
+     Antes de agregar un proyecto aquí, confirma que el repositorio EXISTE en tu GitHub.
+     Si no tienes repositorios públicos, ELIMINA esta sección completa.
+     
+     Formato sugerido para cada proyecto (solo si el repo existe):
+     
+     **Nombre del Proyecto** — [Ver repositorio](https://github.com/LuisVillarrealLopez/NOMBRE-REPO)
+     Descripción breve de una línea.
+     `Tecnología1` `Tecnología2` `Tecnología3`
+     
+     NO inventes enlaces. NO agregues proyectos sin repositorio verificable.
+-->
+
+*Sección pendiente de completar con repositorios públicos verificados.*
+
+---
+
+## <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg> Estadísticas de GitHub
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=LuisVillarrealLopez&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true&bg_color=000000&title_color=F59E0B&icon_color=B91C1C&text_color=ffffff" alt="Estadísticas de GitHub" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuisVillarrealLopez&layout=compact&langs_count=8&theme=radical&hide_border=true&bg_color=000000&title_color=F59E0B&text_color=ffffff" alt="Lenguajes más usados" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=LuisVillarrealLopez&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true&bg_color=000000&title_color=F59E0B&icon_color=B91C1C&text_color=ffffff" alt="Estadísticas" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuisVillarrealLopez&layout=compact&langs_count=8&theme=radical&hide_border=true&bg_color=000000&title_color=F59E0B&text_color=ffffff" alt="Lenguajes" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=LuisVillarrealLopez&theme=dark&hide_border=true&background=000000&ring=F59E0B&fire=B91C1C&currStreakLabel=F59E0B&sideLabels=ffffff&dates=ffffff" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=LuisVillarrealLopez&theme=dark&hide_border=true&background=000000&ring=F59E0B&fire=B91C1C&currStreakLabel=F59E0B&sideLabels=ffffff&dates=ffffff" alt="Racha" />
 </div>
 
 ---
 
-<!-- SECCIÓN: Proyectos -->
-## <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg> Proyectos Destacados
+## <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg> Formación Académica
 
-**Faisán Wok — Sistema de gestión**<br>
-Sistema personal para la administración de un negocio de alimentos: gestión de pedidos, información del negocio y operaciones administrativas.<br>
-`PHP` `Laravel` `MySQL` `Tailwind CSS`
+**Ingeniería en Desarrollo y Gestión de Software**  
+Universidad Tecnológica de la Selva · `2022 – 2026`  
+Egresado, titulación en proceso.
 
-<br>
+**Programa Delfin — Investigación y Desarrollo**  
+Fundación Universitaria Konrad Lorenz · `2025`  
+Participación en el desarrollo de un videojuego en realidad virtual enfocado en migración venezolana y discriminación.
 
-**LupStore — Sistema web**<br>
-Sistema web con interfaces conectadas a base de datos y administración de información mediante operaciones CRUD.<br>
-`PHP` `MySQL` `Bootstrap`
-
-<br>
-
-**EcoRes — Aplicación móvil**<br>
-Aplicación móvil con integración de Firebase para la gestión de información y servicios.<br>
-`Firebase` `Kotlin`
-
-<br>
-
-**AgroSig — Aplicación móvil**<br>
-Aplicación móvil orientada al sector agrícola, con funcionalidades implementadas en Flutter y servicios de Firebase.<br>
-`Flutter` `Firebase`
-
----
-
-<!-- SECCIÓN: Educación y Logros -->
-## <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg> Educación y Logros
-
-**Ingeniería en Desarrollo y Gestión de Software** | *Universidad Tecnológica de la Selva*
-`2022 – 2026` | Egresado, titulación en proceso.
-
-**Programa Delfin — Investigación y Desarrollo** | *Fundación Universitaria Konrad Lorenz*
-`2025` | Desarrollo de un videojuego en realidad virtual enfocado en la migración venezolana y la discriminación.
-
-**Inglés — Nivel A2** | `2025`
+**Inglés — Nivel A2** · `2025`
 
 ---
 
@@ -141,5 +123,5 @@ Aplicación móvil orientada al sector agrícola, con funcionalidades implementa
 </div>
 
 <p align="center">
-  <i>"No importa cuántas veces caigas, sino cuántas veces te levantas. El código y la vida son así."</i>
+  <i>Abierto a oportunidades como Desarrollador Full Stack Junior.</i>
 </p>
