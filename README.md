@@ -56,7 +56,7 @@
 - Organicé el frontend con **arquitectura modular**, separando los servicios de comunicación con la API.
 - Colaboré con el equipo para integrar **Unity, backend y frontend**, manteniendo la calidad bajo plazos ajustados.
 
-### Desarrollador Full Stack | Estadía profesional
+### Desarrollador Full Stack
 **GIM — Grupo Inmobiliario Monterrey / Show Center Complex** — Monterrey, Nuevo León
 `04/2024 – 08/2024`
 
@@ -103,6 +103,7 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
