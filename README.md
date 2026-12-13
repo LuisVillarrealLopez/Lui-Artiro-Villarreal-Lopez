@@ -1,24 +1,31 @@
 <div align="center">
 
-<!-- HEADER: Estilo Videojuego / Anime (Degradado de Negro a Rojo Sangre) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:B91C1C&height=200&section=header&text=Luis%20Arturo%20Villarreal%20L%C3%B3pez&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=El%20Luchador%20Digital%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=18" width="100%" />
+<!-- HEADER: Estilo Cyberpunk / Neón / Arcade -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=45&pause=1000&color=FFFFFF&center=true&vCenter=true&width=800&height=100&lines=Luis+Arturo+Villarreal+L%C3%B3pez" alt="Nombre" />
+  
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=B91C1C&center=true&vCenter=true&width=800&height=50&lines=El+Luchador+Digital+%7C+Full+Stack+Developer" alt="Rol" />
 
-<!-- TYPING: Estilo Código / Anime -->
+<br>
+
+<!-- Efecto de máquina de escribir secundario -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=F59E0B&center=true&vCenter=true&width=700&lines=Jugador+1+listo...;Desarrollador+Web+Full+Stack+Junior;Egresado+de+Ingenier%C3%ADa+en+Software;Laravel+%7C+Next.js+%7C+React+%7C+Node.js" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1000&color=F59E0B&center=true&vCenter=true&width=600&lines=Jugador+1+listo...;Egresado+de+Ingenier%C3%ADa+en+Software;Laravel+%7C+Next.js+%7C+React+%7C+Node.js" alt="Typing SVG" />
 </a>
 
-<!-- CITA: Estilo Paz / Filosofía de las Artes Marciales -->
+<br><br>
+
+<!-- Cita de Paz y Filosofía -->
 <p align="center">
   <i>"El código, como las artes marciales, requiere disciplina, equilibrio y paz mental."</i>
 </p>
 
+<!-- Botones de Contacto Estilo "Menú de Juego" -->
 <p align="center">
   <a href="https://github.com/LuisVillarrealLopez">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/PERFIL-B91C1C?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" alt="GitHub"/>
   </a>
   <a href="mailto:villarrealopezgely@gmail.com">
-    <img src="https://img.shields.io/badge/Email-B91C1C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/CONTACTO-B91C1C?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000" alt="Email"/>
   </a>
 </p>
 
@@ -37,7 +44,7 @@
 
 🚀 **Armas Equipadas (Stack):** **Laravel, Tailwind CSS, Livewire, Node.js, CodeIgniter 4, Next.js, React y MySQL**. También domino el combate móvil con **Flutter, Kotlin y Firebase**.
 
-🤖 **Invocationes (IA):** Utilizo **Kiro** y **Devin** para acelerar el farmeo de código y mejorar la calidad.
+🤖 **Invocaciones (IA):** Utilizo **Kiro** y **Devin** para acelerar el farmeo de código y mejorar la calidad.
 
 🎯 **Misión Actual:** Buscar mi primera oportunidad profesional, integrarme a un equipo (gremio) y demostrar mi estabilidad bajo presión.
 
