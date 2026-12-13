@@ -1,145 +1,117 @@
 <div align="center">
 
-<!-- HEADER -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=45&pause=1000&color=FFFFFF&center=true&vCenter=true&width=800&height=100&lines=Luis+Arturo+Villarreal+L%C3%B3pez" alt="Nombre" />
-  
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=B91C1C&center=true&vCenter=true&width=800&height=50&lines=Full+Stack+Developer+%7C+Junior" alt="Rol" />
+<!-- BANNER SUPERIOR -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,55:7F1D1D,100:B91C1C&height=140&section=header" width="100%" alt="Banner" />
+
+<!-- NOMBRE Y ROL ANIMADO -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=38&pause=1200&color=FFFFFF&center=true&vCenter=true&width=820&height=70&lines=Luis+Arturo+Villarreal+L%C3%B3pez" alt="Luis Arturo Villarreal López" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=F59E0B&center=true&vCenter=true&width=820&height=42&lines=Full+Stack+Developer+%7C+Web+%26+APIs;Backend+(PHP+%2F+Laravel+%2F+CodeIgniter)+%26+Frontend+(Next.js+%2F+React);Mobile+%26+Database+Architecture" alt="Rol" />
 
 <br>
 
-<p align="center">
-  <i>"Disciplina, código y paz mental. No se trata de ganar siempre, sino de mantenerse en pie."</i>
-</p>
+> *"Disciplina, código y paz mental. No se trata de ganar siempre, sino de mantenerse en pie."*
 
-<p align="center">
-  <a href="https://github.com/LuisVillarrealLopez">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" alt="GitHub"/>
-  </a>
-  <a href="mailto:villarrealopezgely@gmail.com">
-    <img src="https://img.shields.io/badge/Email-B91C1C?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000" alt="Email"/>
-  </a>
-</p>
+<br>
 
-</div>
-
----
-
-<!-- SECCIÓN: Perfil -->
-## <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg> Perfil Profesional
-
-<!-- GIF de programador con partículas (Verificado y estable) -->
-<img align="right" src="https://github.com/SP-XD/SP-XD/raw/main/images/dev-working_rounded.gif" width="220" style="margin-left: 20px; border-radius: 10px; border: 1px solid #B91C1C;" alt="Particle Coding" />
-
-**Full Stack Developer Junior** enfocado en construir arquitecturas limpias, APIs REST robustas y soluciones escalables. Egresado de **Ingeniería en Desarrollo y Gestión de Software** (Universidad Tecnológica de la Selva), actualmente en proceso de titulación.
-
-Trabajo tanto en la lógica pesada del backend como en la fluidez del frontend, integrando servicios y manteniendo un alto rendimiento bajo presión. Actualmente resido en **Rayón, Chiapas, México**.
-
-<br clear="right"/>
-
----
-
-<!-- SECCIÓN: Experiencia -->
-## <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> Experiencia
-
-**Desarrollador Full Stack** | *Useller CS Creative IT Software Solutions*
-`01/2026 – 04/2026 | Guadalajara, Jalisco`
-- Desarrollé una API REST con **PHP y CodeIgniter 4** para recibir información generada por un simulador de montacargas en Unity.
-- Implementé la lógica backend para procesar, gestionar y almacenar la información en **MySQL**.
-- Desarrollé el frontend con **Next.js y JavaScript**, organizando el código en una arquitectura modular.
-- Colaboré en la integración de Unity, backend y frontend bajo plazos ajustados.
-
-**Desarrollador Full Stack** | *GIM — Grupo Inmobiliario Monterrey*
-`04/2024 – 08/2024 | Monterrey, Nuevo León`
-- Desarrollé un sistema web para la gestión y control del inventario del área de TI.
-- Implementé funcionalidades backend con **Laravel y Node.js**.
-- Construí interfaces web con **Tailwind CSS y Livewire**.
-- Configuré el entorno de trabajo en **Pop!_OS (Linux)**.
-
----
-
-<!-- SECCIÓN: Stack (ESTA VEZ SÍ FUNCIONA) -->
-## <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg> Arsenal Tecnológico
-
-<div align="left">
-
-**Web & Backend**<br>
-<img src="https://skillicons.dev/icons?i=php,laravel,js,react,nextjs,nodejs,tailwind" width="300" alt="Web & Backend" />
-
-**Desarrollo Móvil**<br>
-<img src="https://skillicons.dev/icons?i=flutter,kotlin,androidstudio,firebase" width="180" alt="Desarrollo Móvil" />
-
-**Datos & APIs**<br>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,postman" width="140" alt="Datos & APIs" />
-
-**Entorno & Despliegue**<br>
-<img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,linux,vercel" width="260" alt="Entorno & Despliegue" />
-
-**Herramientas de IA**<br>
-<img src="https://img.shields.io/badge/Kiro-000000?style=flat-square&logoColor=white&labelColor=B91C1C" alt="Kiro"/>
-<img src="https://img.shields.io/badge/Devin-000000?style=flat-square&logoColor=white&labelColor=B91C1C" alt="Devin"/>
+<!-- ENLACES RÁPIDOS -->
+<a href="https://github.com/LuisVillarrealLopez">
+  <img src="https://img.shields.io/badge/GitHub-LuisVillarrealLopez-000000?style=for-the-badge&logo=github&logoColor=white&labelColor=181717" alt="GitHub" />
+</a>
+<a href="mailto:villarrealopezgely@gmail.com">
+  <img src="https://img.shields.io/badge/Email-villarrealopezgely%40gmail.com-B91C1C?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000" alt="Email" />
+</a>
 
 </div>
 
 ---
 
-<!-- SECCIÓN: Métricas -->
-## <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg> Métricas
+## 👨‍💻 Perfil Profesional
+
+<img align="right" src="https://github.com/SP-XD/SP-XD/raw/main/images/dev-working_rounded.gif" width="210" alt="Desarrollador trabajando" />
+
+**Full Stack Developer** enfocado en construir arquitecturas limpias, APIs REST confiables y aplicaciones web y móviles mantenibles. Egresado de **Ingeniería en Desarrollo y Gestión de Software** por la *Universidad Tecnológica de la Selva* (en proceso de titulación).
+
+Me desenvuelvo tanto en lógica de servidor y bases de datos como en interfaces modernas, integrando servicios y resolviendo problemas técnicos con criterio práctico. Resido en **Rayón, Chiapas, México**.
+
+<br clear="right" />
+
+---
+
+## 💼 Experiencia
+
+### Desarrollador Full Stack · *Useller CS Creative IT Software Solutions*
+`Ene 2026 – Abr 2026` · **Guadalajara, Jalisco**
+
+- Diseñé y desarrollé una **API REST en PHP y CodeIgniter 4** para ingestar y gestionar datos emitidos por un simulador de montacargas en **Unity**.
+- Implementé el procesamiento, validación y persistencia de información en **MySQL**.
+- Construí el frontend en **Next.js y JavaScript** bajo una arquitectura modular.
+- Coordiné la integración entre Unity, backend y frontend cumpliendo tiempos de entrega exigentes.
+
+### Desarrollador Full Stack · *GIM — Grupo Inmobiliario Monterrey*
+`Abr 2024 – Ago 2024` · **Monterrey, Nuevo León**
+
+- Desarrollé un sistema web para el control y seguimiento de inventario del área de TI.
+- Implementé servicios y lógica de negocio con **Laravel y Node.js**.
+- Creé interfaces reactivas con **Tailwind CSS y Livewire**.
+- Trabajé sobre entornos **Linux (Pop!_OS)**.
+
+---
+
+## 🛠️ Arsenal Tecnológico
+
+| Área | Tecnologías |
+| :--- | :--- |
+| **Frontend & Web** | <img src="https://skillicons.dev/icons?i=js,react,nextjs,tailwind" height="28" alt="Frontend" /> |
+| **Backend & Frameworks** | <img src="https://skillicons.dev/icons?i=php,laravel,nodejs" height="28" alt="Backend" /> |
+| **Móvil** | <img src="https://skillicons.dev/icons?i=flutter,kotlin,androidstudio,firebase" height="28" alt="Mobile" /> |
+| **Bases de Datos & APIs** | <img src="https://skillicons.dev/icons?i=mysql,postgres,postman" height="28" alt="Databases and APIs" /> |
+| **Herramientas & Entorno** | <img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,linux,vercel" height="28" alt="Tools and Environment" /> |
+
+**Asistentes e IA de desarrollo:** `Kiro` · `Devin`
+
+---
+
+## 🚀 Proyectos Destacados
+
+| Proyecto | Descripción | Stack |
+| :--- | :--- | :--- |
+| **Faisán Wok** | Sistema de gestión para negocio de alimentos: control de pedidos, catálogo y operación administrativa. | `PHP` `Laravel` `MySQL` `Tailwind CSS` |
+| **LupStore** | Aplicación web con operaciones CRUD conectadas a base de datos para administración de catálogo/registros. | `PHP` `MySQL` `Bootstrap` |
+| **EcoRes** | Aplicación móvil con autenticación/servicios en la nube y gestión de datos en tiempo real. | `Kotlin` `Firebase` |
+| **AgroSig** | Aplicación móvil enfocada en el sector agrícola con apoyo de servicios en la nube. | `Flutter` `Firebase` |
+
+> *Tip: Si enlazas cada nombre de proyecto a su repositorio o demo (por ejemplo `[Faisán Wok](https://github.com/LuisVillarrealLopez/...)`), el perfil se vuelve mucho más accionable.*
+
+---
+
+## 📊 Métricas de GitHub
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=LuisVillarrealLopez&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true&bg_color=000000&title_color=F59E0B&icon_color=B91C1C&text_color=ffffff" alt="Estadísticas de GitHub" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuisVillarrealLopez&layout=compact&langs_count=8&theme=radical&hide_border=true&bg_color=000000&title_color=F59E0B&text_color=ffffff" alt="Lenguajes más usados" />
-</div>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=LuisVillarrealLopez&theme=dark&hide_border=true&background=000000&ring=F59E0B&fire=B91C1C&currStreakLabel=F59E0B&sideLabels=ffffff&dates=ffffff" alt="GitHub Streak" />
+<img src="https://github-readme-stats.vercel.app/api?username=LuisVillarrealLopez&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=000000&title_color=F59E0B&icon_color=B91C1C&text_color=FFFFFF" height="165" alt="Estadísticas de GitHub" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuisVillarrealLopez&layout=compact&langs_count=8&hide_border=true&bg_color=000000&title_color=F59E0B&text_color=FFFFFF" height="165" alt="Lenguajes más usados" />
+
+<br>
+
+<img src="https://streak-stats.demolab.com?user=LuisVillarrealLopez&theme=dark&hide_border=true&background=000000&ring=F59E0B&fire=B91C1C&currStreakLabel=F59E0B&sideLabels=FFFFFF&dates=FFFFFF" alt="Racha en GitHub" />
+
 </div>
 
 ---
 
-<!-- SECCIÓN: Proyectos -->
-## <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg> Proyectos Destacados
+## 🎓 Educación, Investigación e Idiomas
 
-**Faisán Wok — Sistema de gestión**<br>
-Sistema personal para la administración de un negocio de alimentos: gestión de pedidos, información del negocio y operaciones administrativas.<br>
-`PHP` `Laravel` `MySQL` `Tailwind CSS`
-
-<br>
-
-**LupStore — Sistema web**<br>
-Sistema web con interfaces conectadas a base de datos y administración de información mediante operaciones CRUD.<br>
-`PHP` `MySQL` `Bootstrap`
-
-<br>
-
-**EcoRes — Aplicación móvil**<br>
-Aplicación móvil con integración de Firebase para la gestión de información y servicios.<br>
-`Firebase` `Kotlin`
-
-<br>
-
-**AgroSig — Aplicación móvil**<br>
-Aplicación móvil orientada al sector agrícola, con funcionalidades implementadas en Flutter y servicios de Firebase.<br>
-`Flutter` `Firebase`
-
----
-
-<!-- SECCIÓN: Educación y Logros -->
-## <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg> Educación y Logros
-
-**Ingeniería en Desarrollo y Gestión de Software** | *Universidad Tecnológica de la Selva*
-`2022 – 2026` | Egresado, titulación en proceso.
-
-**Programa Delfin — Investigación y Desarrollo** | *Fundación Universitaria Konrad Lorenz*
-`2025` | Desarrollo de un videojuego en realidad virtual enfocado en la migración venezolana y la discriminación.
-
-**Inglés — Nivel A2** | `2025`
+- **Ingeniería en Desarrollo y Gestión de Software** — *Universidad Tecnológica de la Selva* (`2022 – 2026`) · Egresado, en proceso de titulación.
+- **Programa Delfín (Verano de Investigación Científica y Tecnológica)** — *Fundación Universitaria Konrad Lorenz* (`2025`) · Desarrollo de un videojuego en **realidad virtual** enfocado en temáticas de migración y discriminación.
+- **Inglés** — Nivel **A2** (`2025`, en mejora continua para lectura técnica y documentación).
 
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:B91C1C,100:000000&height=100&section=footer" width="100%" />
-</div>
 
-<p align="center">
-  <i>"No importa cuántas veces caigas, sino cuántas veces te levantas. El código y la vida son así."</i>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:B91C1C,45:7F1D1D,100:000000&height=95&section=footer" width="100%" alt="Footer" />
+
+> *"No importa cuántas veces caigas, sino cuántas veces te levantas. El código y la vida son así."*
+
+</div>
