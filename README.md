@@ -36,6 +36,8 @@
 
 🚀 Mi stack principal incluye **Laravel, Tailwind CSS, Livewire, Node.js, CodeIgniter 4, Next.js, React y MySQL**. También tengo experiencia en desarrollo móvil con **Flutter, Kotlin y Firebase**.
 
+🤖 Utilizo herramientas de IA como **Kiro** y **Devin** para acelerar el desarrollo, automatizar tareas y mejorar la calidad del código.
+
 🎯 Me caracterizo por integrarme rápidamente a equipos de trabajo, cumplir con los tiempos de entrega y mantener un desempeño estable bajo presión.
 
 📫 **Ubicación:** Rayón, Chiapas, México · **Teléfono:** +52 919 143 1568
@@ -107,6 +109,11 @@
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+**Herramientas de IA para Desarrollo**
+
+![Kiro](https://img.shields.io/badge/Kiro-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![Devin](https://img.shields.io/badge/Devin-6C47FF?style=flat-square&logo=openai&logoColor=white)
 
 ---
 
