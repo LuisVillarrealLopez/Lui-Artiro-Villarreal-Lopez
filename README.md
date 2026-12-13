@@ -9,23 +9,23 @@
 
 <!-- Efecto de máquina de escribir secundario -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1000&color=F59E0B&center=true&vCenter=true&width=600&lines=Jugador+1+listo...;Egresado+de+Ingenier%C3%ADa+en+Software;Laravel+%7C+Next.js+%7C+React+%7C+Node.js" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1000&color=F59E0B&center=true&vCenter=true&width=600&lines=System.out.println(%22Iniciando+sistema...%22);Egresado+de+Ingenier%C3%ADa+en+Software;Laravel+%7C+Next.js+%7C+React+%7C+Node.js" alt="Typing SVG" />
 </a>
 
 <br><br>
 
 <!-- Cita de Paz y Filosofía -->
 <p align="center">
-  <i>"El código, como las artes marciales, requiere disciplina, equilibrio y paz mental."</i>
+  <i>"Disciplina, código y paz mental. No se trata de ganar siempre, sino de mantenerse en pie."</i>
 </p>
 
 <!-- Botones de Contacto Estilo "Menú de Juego" -->
 <p align="center">
   <a href="https://github.com/LuisVillarrealLopez">
-    <img src="https://img.shields.io/badge/PERFIL-B91C1C?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GITHUB-B91C1C?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" alt="GitHub"/>
   </a>
   <a href="mailto:villarrealopezgely@gmail.com">
-    <img src="https://img.shields.io/badge/CONTACTO-B91C1C?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000" alt="Email"/>
+    <img src="https://img.shields.io/badge/EMAIL-B91C1C?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000" alt="Email"/>
   </a>
 </p>
 
@@ -33,31 +33,31 @@
 
 ---
 
-<!-- SECCIÓN: Sobre Mí (Estilo Menú de Personaje) -->
-## <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg> Perfil de Jugador
+<!-- SECCIÓN: Sobre Mí -->
+## <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg> Perfil Profesional
 
 <img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="220" style="margin-left: 20px; border-radius: 10px; border: 2px solid #B91C1C;" alt="Coding gif"/>
 
-🎓 **Nivel de Educación:** Egresado de **Ingeniería en Desarrollo y Gestión de Software** (Universidad Tecnológica de la Selva). *En proceso de titulación (Nivel 99).*
+Egresado de **Ingeniería en Desarrollo y Gestión de Software** (Universidad Tecnológica de la Selva). Actualmente en proceso de titulación.
 
-💻 **Clase Principal:** **Full Stack Developer Junior**. Especializado en crear soluciones completas, desde el backend (defensa) hasta el frontend (ataque).
+**Full Stack Developer Junior** enfocado en construir arquitecturas limpias, APIs REST robustas y soluciones que aguanten la presión en producción. Trabajo tanto en la lógica pesada del backend como en la fluidez del frontend.
 
-🚀 **Armas Equipadas (Stack):** **Laravel, Tailwind CSS, Livewire, Node.js, CodeIgniter 4, Next.js, React y MySQL**. También domino el combate móvil con **Flutter, Kotlin y Firebase**.
+**Stack de Combate:** Laravel, Tailwind CSS, Livewire, Node.js, CodeIgniter 4, Next.js, React y MySQL. Con experiencia adicional en desarrollo móvil (Flutter, Kotlin, Firebase).
 
-🤖 **Invocaciones (IA):** Utilizo **Kiro** y **Devin** para acelerar el farmeo de código y mejorar la calidad.
+**Herramientas de Aceleración:** Implementación de Kiro y Devin (IA) en el flujo de trabajo para auditoría de código y optimización de tiempos.
 
-🎯 **Misión Actual:** Buscar mi primera oportunidad profesional, integrarme a un equipo (gremio) y demostrar mi estabilidad bajo presión.
+**Objetivo:** Integrarme a un equipo técnico de alto rendimiento, aportar estabilidad bajo plazos ajustados y escalar mis habilidades al siguiente nivel.
 
-📍 **Región:** Rayón, Chiapas, México.
+📍 **Ubicación:** Rayón, Chiapas, México.
 
 <br clear="right"/>
 
 ---
 
-<!-- SECCIÓN: Experiencia (Estilo Línea de Tiempo de Batallas) -->
-## <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> Historial de Batallas
+<!-- SECCIÓN: Experiencia -->
+## <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> Experiencia
 
-### 🥊 Desarrollador Full Stack | Estadía profesional
+### Desarrollador Full Stack | Estadía profesional
 **Useller CS Creative IT Software Solutions** — Guadalajara, Jalisco
 `01/2026 – 04/2026`
 
@@ -67,7 +67,7 @@
 - Organicé el frontend con **arquitectura modular**, separando los servicios de comunicación con la API.
 - Colaboré con el equipo para integrar **Unity, backend y frontend**, manteniendo la calidad bajo plazos ajustados.
 
-### 🥊 Desarrollador Full Stack
+### Desarrollador Full Stack
 **GIM — Grupo Inmobiliario Monterrey / Show Center Complex** — Monterrey, Nuevo León
 `04/2024 – 08/2024`
 
@@ -79,10 +79,10 @@
 
 ---
 
-<!-- SECCIÓN: Stack (Estilo Inventario) -->
-## <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg> Inventario de Habilidades
+<!-- SECCIÓN: Stack -->
+## <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg> Arsenal Tecnológico
 
-### ⚔️ Combate Web (Frameworks & Lenguajes)
+### Web & Backend
 <p align="left">
   <img src="https://skillicons.dev/icons?i=php" width="48" height="48" alt="PHP" />
   <img src="https://skillicons.dev/icons?i=laravel" width="48" height="48" alt="Laravel" />
@@ -93,7 +93,7 @@
   <img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="Tailwind CSS" />
 </p>
 
-### 📱 Combate Móvil (Desarrollo Android)
+### Desarrollo Móvil
 <p align="left">
   <img src="https://skillicons.dev/icons?i=flutter" width="48" height="48" alt="Flutter" />
   <img src="https://skillicons.dev/icons?i=kotlin" width="48" height="48" alt="Kotlin" />
@@ -101,14 +101,14 @@
   <img src="https://skillicons.dev/icons?i=firebase" width="48" height="48" alt="Firebase" />
 </p>
 
-### 🗄️ Almacenamiento (Bases de Datos & APIs)
+### Datos & APIs
 <p align="left">
   <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" />
   <img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL" />
   <img src="https://skillicons.dev/icons?i=postman" width="48" height="48" alt="Postman" />
 </p>
 
-### 🛠️ Equipamiento (Herramientas y Entornos)
+### Entorno & Despliegue
 <p align="left">
   <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" />
   <img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" />
@@ -118,7 +118,7 @@
   <img src="https://skillicons.dev/icons?i=vercel" width="48" height="48" alt="Vercel" />
 </p>
 
-### 🤖 Invocaciones (Herramientas de IA)
+### Herramientas de IA
 <p align="left">
   <img src="https://img.shields.io/badge/Kiro-181717?style=flat-square&logoColor=white&labelColor=B91C1C" alt="Kiro"/>
   <img src="https://img.shields.io/badge/Devin-181717?style=flat-square&logoColor=white&labelColor=B91C1C" alt="Devin"/>
@@ -126,8 +126,8 @@
 
 ---
 
-<!-- SECCIÓN: Stats (Estilo Scoreboard) -->
-## <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg> Scoreboard
+<!-- SECCIÓN: Stats -->
+## <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg> Métricas
 
 <div align="center">
   <img height="165em" src="https://github-readme-stats.vercel.app/api?username=LuisVillarrealLopez&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true&bg_color=000000&title_color=F59E0B&icon_color=B91C1C&text_color=ffffff" alt="Estadísticas de GitHub" />
@@ -140,26 +140,26 @@
 
 ---
 
-<!-- SECCIÓN: Proyectos (Estilo Misiones) -->
-## <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><line x1="10" y1="9" x2="8" y2="9"/></svg> Misiones Completadas
+<!-- SECCIÓN: Proyectos -->
+## <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><line x1="10" y1="9" x2="8" y2="9"/></svg> Proyectos
 
 <div align="center">
   <img src="https://media.giphy.com/media/xT9IgzoKnwFNmISR8I/giphy.gif" width="180" alt="Laptop animada" />
 </div>
 
-**🍜 Faisán Wok — Sistema de gestión**
+**Faisán Wok — Sistema de gestión**
 Sistema personal para la administración de un negocio de alimentos: gestión de pedidos, información del negocio y operaciones administrativas.
 `PHP` `Laravel` `MySQL` `Tailwind CSS`
 
-**🛒 LupStore — Sistema web**
+**LupStore — Sistema web**
 Sistema web con interfaces conectadas a base de datos y administración de información mediante operaciones CRUD.
 `PHP` `MySQL` `Bootstrap`
 
-**📱 EcoRes — Aplicación móvil**
+**EcoRes — Aplicación móvil**
 Aplicación móvil con integración de Firebase para la gestión de información y servicios.
 `Firebase` `Kotlin`
 
-**🌾 AgroSig — Aplicación móvil**
+**AgroSig — Aplicación móvil**
 Aplicación móvil orientada al sector agrícola, con funcionalidades implementadas en Flutter y servicios de Firebase.
 `Flutter` `Firebase`
 
@@ -171,23 +171,23 @@ Aplicación móvil orientada al sector agrícola, con funcionalidades implementa
 
 ---
 
-<!-- SECCIÓN: Logros (Estilo Trofeos de Anime/Videojuego) -->
-## <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg> Trofeos y Logros
+<!-- SECCIÓN: Logros -->
+## <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg> Certificaciones y Logros
 
-**🏆 Programa Delfin — Participación en proyecto de investigación y desarrollo**
+**Programa Delfin — Investigación y Desarrollo**
 Fundación Universitaria Konrad Lorenz · 2025
-Participación en el desarrollo de un videojuego en realidad virtual enfocado en la migración venezolana y la discriminación. *(Una misión de alto nivel)*.
+Desarrollo de un videojuego en realidad virtual enfocado en la migración venezolana y la discriminación.
 
-**🌐 Inglés — Nivel A2**
-Certificación obtenida en 2025. *(Comunicación básica para el campo de batalla)*.
+**Inglés — Nivel A2**
+Certificación obtenida en 2025.
 
 ---
 
-<!-- SECCIÓN FINAL: Mensaje de Paz -->
+<!-- SECCIÓN FINAL -->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:B91C1C,100:000000&height=100&section=footer" width="100%" />
 </div>
 
 <p align="center">
-  <i>"La verdadera fuerza no está en ganar siempre, sino en mantener la paz interior mientras se libra la batalla."</i>
+  <i>"No importa cuántas veces caigas, sino cuántas veces te levantas. El código y la vida son así."</i>
 </p>
