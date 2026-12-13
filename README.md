@@ -3,7 +3,7 @@
 <!-- HEADER: Estilo Cyberpunk / Neón / Arcade -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=45&pause=1000&color=FFFFFF&center=true&vCenter=true&width=800&height=100&lines=Luis+Arturo+Villarreal+L%C3%B3pez" alt="Nombre" />
   
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=B91C1C&center=true&vCenter=true&width=800&height=50&lines=El+Luchador+Digital+%7C+Full+Stack+Developer" alt="Rol" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=B91C1C&center=true&vCenter=true&width=800&height=50&lines=Full+Stack+Developer+%7C+Junior" alt="Rol" />
 
 <br>
 
