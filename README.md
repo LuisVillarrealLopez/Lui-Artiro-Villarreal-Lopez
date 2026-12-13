@@ -27,7 +27,7 @@
 <!-- SECCIÓN: Perfil -->
 ## <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg> Perfil Profesional
 
-<!-- GIF de programador con partículas (Verificado y estable) -->
+<!-- GIF de programador con partículas -->
 <img align="right" src="https://github.com/SP-XD/SP-XD/raw/main/images/dev-working_rounded.gif" width="220" style="margin-left: 20px; border-radius: 10px; border: 1px solid #B91C1C;" alt="Particle Coding" />
 
 **Full Stack Developer Junior** enfocado en construir arquitecturas limpias, APIs REST robustas y soluciones escalables. Egresado de **Ingeniería en Desarrollo y Gestión de Software** (Universidad Tecnológica de la Selva), actualmente en proceso de titulación.
@@ -57,22 +57,71 @@ Trabajo tanto en la lógica pesada del backend como en la fluidez del frontend, 
 
 ---
 
-<!-- SECCIÓN: Stack -->
+<!-- SECCIÓN: Stack con Animación de Ondas -->
 ## <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg> Arsenal Tecnológico
 
 <div align="left">
 
 **Web & Backend**<br>
-<img src="https://skillicons.dev/icons?i=php,laravel,js,react,nextjs,nodejs,tailwind" width="300" alt="Web & Backend" />
+<!-- Efecto de onda usando la propiedad de animación de SVG -->
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="64" viewBox="0 0 300 64">
+  <defs>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <image href="https://skillicons.dev/icons?i=php,laravel,js,react,nextjs,nodejs,tailwind" x="0" y="0" width="300" height="48" style="filter: url(#glow);" />
+  <animate attributeName="opacity" values="1;0.6;1" dur="2s" repeatCount="indefinite" />
+</svg>
 
 **Desarrollo Móvil**<br>
-<img src="https://skillicons.dev/icons?i=flutter,kotlin,androidstudio,firebase" width="180" alt="Desarrollo Móvil" />
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="64" viewBox="0 0 180 64">
+  <defs>
+    <filter id="glow2">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <image href="https://skillicons.dev/icons?i=flutter,kotlin,androidstudio,firebase" x="0" y="0" width="180" height="48" style="filter: url(#glow2);" />
+  <animate attributeName="opacity" values="1;0.6;1" dur="2s" repeatCount="indefinite" />
+</svg>
 
 **Datos & APIs**<br>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,postman" width="140" alt="Datos & APIs" />
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="64" viewBox="0 0 140 64">
+  <defs>
+    <filter id="glow3">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <image href="https://skillicons.dev/icons?i=mysql,postgres,postman" x="0" y="0" width="140" height="48" style="filter: url(#glow3);" />
+  <animate attributeName="opacity" values="1;0.6;1" dur="2s" repeatCount="indefinite" />
+</svg>
 
 **Entorno & Despliegue**<br>
-<img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,linux,vercel" width="260" alt="Entorno & Despliegue" />
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="64" viewBox="0 0 260 64">
+  <defs>
+    <filter id="glow4">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <image href="https://skillicons.dev/icons?i=git,github,gitlab,vscode,linux,vercel" x="0" y="0" width="260" height="48" style="filter: url(#glow4);" />
+  <animate attributeName="opacity" values="1;0.6;1" dur="2s" repeatCount="indefinite" />
+</svg>
 
 **Herramientas de IA**<br>
 <img src="https://img.shields.io/badge/Kiro-000000?style=flat-square&logoColor=white&labelColor=B91C1C" alt="Kiro"/>
