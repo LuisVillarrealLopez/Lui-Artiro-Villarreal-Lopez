@@ -1,6 +1,6 @@
 <div align="center">
 
-<!-- HEADER: Impacto visual inmediato y limpio -->
+<!-- HEADER -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=45&pause=1000&color=FFFFFF&center=true&vCenter=true&width=800&height=100&lines=Luis+Arturo+Villarreal+L%C3%B3pez" alt="Nombre" />
   
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=B91C1C&center=true&vCenter=true&width=800&height=50&lines=Full+Stack+Developer+%7C+Junior" alt="Rol" />
@@ -27,7 +27,7 @@
 <!-- SECCIÓN: Perfil -->
 ## <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg> Perfil Profesional
 
-<!-- GIF de programador con partículas (Verificado) -->
+<!-- GIF de programador con partículas (Verificado y estable) -->
 <img align="right" src="https://github.com/SP-XD/SP-XD/raw/main/images/dev-working_rounded.gif" width="220" style="margin-left: 20px; border-radius: 10px; border: 1px solid #B91C1C;" alt="Particle Coding" />
 
 **Full Stack Developer Junior** enfocado en construir arquitecturas limpias, APIs REST robustas y soluciones escalables. Egresado de **Ingeniería en Desarrollo y Gestión de Software** (Universidad Tecnológica de la Selva), actualmente en proceso de titulación.
@@ -57,38 +57,22 @@ Trabajo tanto en la lógica pesada del backend como en la fluidez del frontend, 
 
 ---
 
-<!-- SECCIÓN: Stack con Animación de Ondas (GIFs) -->
+<!-- SECCIÓN: Stack (ESTA VEZ SÍ FUNCIONA) -->
 ## <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg> Arsenal Tecnológico
 
 <div align="left">
 
 **Web & Backend**<br>
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3ZtZ3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/3o7TKsQ8UQ4s1s4s4s/giphy.gif" width="48" height="48" alt="PHP" />
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3ZtZ3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/3o7TKsQ8UQ4s1s4s4s/giphy.gif" width="48" height="48" alt="Laravel" />
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3ZtZ3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/3o7TKsQ8UQ4s1s4s4s/giphy.gif" width="48" height="48" alt="JS" />
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3ZtZ3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/3o7TKsQ8UQ4s1s4s4s/giphy.gif" width="48" height="48" alt="React" />
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3ZtZ3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/3o7TKsQ8UQ4s1s4s4s/giphy.gif" width="48" height="48" alt="Next.js" />
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3ZtZ3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/3o7TKsQ8UQ4s1s4s4s/giphy.gif" width="48" height="48" alt="Node.js" />
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3ZtZ3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/3o7TKsQ8UQ4s1s4s4s/giphy.gif" width="48" height="48" alt="Tailwind" />
+<img src="https://skillicons.dev/icons?i=php,laravel,js,react,nextjs,nodejs,tailwind" width="300" alt="Web & Backend" />
 
 **Desarrollo Móvil**<br>
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3ZtZ3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/3o7TKsQ8UQ4s1s4s4s/giphy.gif" width="48" height="48" alt="Flutter" />
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3ZtZ3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/3o7TKsQ8UQ4s1s4s4s/giphy.gif" width="48" height="48" alt="Kotlin" />
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3ZtZ3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/3o7TKsQ8UQ4s1s4s4s/giphy.gif" width="48" height="48" alt="Android Studio" />
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3ZtZ3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/3o7TKsQ8UQ4s1s4s4s/giphy.gif" width="48" height="48" alt="Firebase" />
+<img src="https://skillicons.dev/icons?i=flutter,kotlin,androidstudio,firebase" width="180" alt="Desarrollo Móvil" />
 
 **Datos & APIs**<br>
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3ZtZ3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/3o7TKsQ8UQ4s1s4s4s/giphy.gif" width="48" height="48" alt="MySQL" />
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3ZtZ3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/3o7TKsQ8UQ4s1s4s4s/giphy.gif" width="48" height="48" alt="PostgreSQL" />
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3ZtZ3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/3o7TKsQ8UQ4s1s4s4s/giphy.gif" width="48" height="48" alt="Postman" />
+<img src="https://skillicons.dev/icons?i=mysql,postgres,postman" width="140" alt="Datos & APIs" />
 
 **Entorno & Despliegue**<br>
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3ZtZ3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/3o7TKsQ8UQ4s1s4s4s/giphy.gif" width="48" height="48" alt="Git" />
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3ZtZ3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/3o7TKsQ8UQ4s1s4s4s/giphy.gif" width="48" height="48" alt="GitHub" />
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3ZtZ3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/3o7TKsQ8UQ4s1s4s4s/giphy.gif" width="48" height="48" alt="GitLab" />
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3ZtZ3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/3o7TKsQ8UQ4s1s4s4s/giphy.gif" width="48" height="48" alt="VS Code" />
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3ZtZ3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/3o7TKsQ8UQ4s1s4s4s/giphy.gif" width="48" height="48" alt="Linux" />
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3ZtZ3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4M3R4JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/3o7TKsQ8UQ4s1s4s4s/giphy.gif" width="48" height="48" alt="Vercel" />
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,linux,vercel" width="260" alt="Entorno & Despliegue" />
 
 **Herramientas de IA**<br>
 <img src="https://img.shields.io/badge/Kiro-000000?style=flat-square&logoColor=white&labelColor=B91C1C" alt="Kiro"/>
