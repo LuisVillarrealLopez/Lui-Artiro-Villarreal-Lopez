@@ -56,7 +56,7 @@
 - Organicé el frontend con **arquitectura modular**, separando los servicios de comunicación con la API.
 - Colaboré con el equipo para integrar **Unity, backend y frontend**, manteniendo la calidad bajo plazos ajustados.
 
-### Desarrollador Full Stack
+### Desarrollador Full Stack | Estadia profesioal
 **GIM — Grupo Inmobiliario Monterrey / Show Center Complex** — Monterrey, Nuevo León
 `04/2024 – 08/2024`
 
