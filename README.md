@@ -1,13 +1,11 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=42&pause=1400&color=FFFFFF&center=true&vCenter=true&width=720&height=90&lines=Luis+Arturo+Villarreal+L%C3%B3pez" alt="Luis Arturo Villarreal López" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1400&color=B91C1C&center=true&vCenter=true&width=720&height=40&lines=Full+Stack+Developer+%7C+Junior" alt="Full Stack Developer Junior" />
+<img src="setup.svg" width="800" alt="Setup gamer — Luis Arturo Villarreal López" />
 
 <br>
 
 <a href="https://open.spotify.com/search/Solofican12%20Milo%20J" target="_blank">
-  <img src="spotify-wave.png" width="360" alt="Solofican12 — Milo J" />
+  <img src="spotify-wave.png" width="320" alt="Solofican12 — Milo J" />
 </a>
 
 <p>
