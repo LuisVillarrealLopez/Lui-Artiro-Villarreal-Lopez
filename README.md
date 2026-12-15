@@ -92,8 +92,8 @@ He trabajado en entornos profesionales desarrollando backend con **PHP/CodeIgnit
 Universidad Tecnológica de la Selva · `2022 – 2026`  
 Egresado, titulación en proceso.
 
-**Programa Delfin — Investigación y Desarrollo**  
-Fundación Universitaria Konrad Lorenz · `2025`  
+**Programa Delfin — Intercambio de Investigación**  
+Fundación Universitaria Konrad Lorenz · Bogotá, Colombia · `2025`  
 Participación en el desarrollo de un videojuego en realidad virtual enfocado en migración venezolana y discriminación.
 
 **Inglés técnico** · `2025`  
