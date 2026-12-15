@@ -29,7 +29,7 @@ Trabajo con backend en **PHP / CodeIgniter 4 / Laravel**, frontend en **Next.js 
 
 ---
 
-## Experiencia
+## Practicas de estadia
 
 ### Desarrollador Full Stack · Useller CS Creative IT Software Solutions
 `01/2026 – 04/2026 · Guadalajara, Jalisco`
