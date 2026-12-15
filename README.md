@@ -37,7 +37,7 @@ He trabajado en entornos profesionales desarrollando backend con **PHP/CodeIgnit
 ## <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> Experiencia
 
 **Desarrollador Full Stack** | *Useller CS Creative IT Software Solutions*  
-`01/2026 – 04/2026 | Guadalajara, Jalisco` ⚠️ *(verifica esta fecha)*
+`01/2026 – 04/2026 | Guadalajara, Jalisco`
 - Desarrollé una API REST con **PHP y CodeIgniter 4** para recibir información de un simulador de montacargas en Unity.
 - Implementé la lógica backend para procesar y almacenar datos en **MySQL**.
 - Desarrollé el frontend con **Next.js y JavaScript** para consultar y presentar la información del backend.
