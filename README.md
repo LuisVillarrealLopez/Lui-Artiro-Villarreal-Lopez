@@ -111,7 +111,7 @@ Trabajo con backend en **PHP / CodeIgniter 4 / Laravel**, frontend en **Next.js 
 ## Formación
 
 **Ingeniería en Desarrollo y Gestión de Software**  
-Universidad Tecnológica de la Selva · `2022 – 2026`  
+Universidad Tecnológica de la Selva · `2023 – 2026`  
 Egresado, titulación en proceso.
 
 **Programa Delfin — Intercambio de Investigación**  
