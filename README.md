@@ -1,18 +1,23 @@
-&#x20;\<div align="center">
+ <div align="center">
 
-\<img src="[https://raw.githubusercontent.com/LuisVillarrealLopez/Lui-Artiro-Villarreal-Lopez/main/setup.svg?v=4](https://raw.githubusercontent.com/LuisVillarrealLopez/Lui-Artiro-Villarreal-Lopez/main/setup.svg?v=4)" width="100%" alt="Setup de desarrollo de Luis Arturo Villarreal López" />
+  <img src="https://raw.githubusercontent.com/LuisVillarrealLopez/Lui-Arturo-Villarreal-Lopez/main/setup.svg?v=4" width="100%" alt="Setup de desarrollo de Luis Arturo Villarreal López" />
 
-\<br/>
+  <br/>
 
-\<a href="[https://github.com/LuisVillarrealLopez](https://github.com/LuisVillarrealLopez)">   \<img src="[https://img.shields.io/badge/GitHub-0A0A0A?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-0A0A0A?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/> \</a> \<a href="mailto\:villarrealopezgely\@gmail.com">   \<img src="[https://img.shields.io/badge/Email-B91C1C?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-B91C1C?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/> \</a>
+  <a href="https://github.com/LuisVillarrealLopez">
+    <img src="https://img.shields.io/badge/GitHub-0A0A0A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="mailto:villarrealopezgely@gmail.com">
+    <img src="https://img.shields.io/badge/Email-B91C1C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
 
-\<br/>\<br/>
+  <br/><br/>
 
-### Full Stack Developer Junior
+  <h3>Full Stack Developer Junior</h3>
 
-*Disciplina, código y aprendizaje continuo.*
+  <i>Disciplina, código y aprendizaje continuo.</i>
 
-\</div>
+</div>
 
 ---
 
@@ -55,53 +60,53 @@ Me gusta aprender nuevas herramientas, resolver problemas y desarrollar aplicaci
 - Implementación de operaciones CRUD utilizando **Laravel**.
 - Desarrollo de interfaces con **Tailwind CSS y Livewire**.
 - Desarrollo de servicios backend utilizando **Node.js**.
-- Trabajo en entorno Linux con **Pop!\_OS**.
+- Trabajo en entorno Linux con **Pop!_OS**.
 
 ---
 
 ## 🛠️ Tecnologías y herramientas
 
-\<div align="center">
+<div align="center">
 
 **Backend**
 
-\<img src="[https://skillicons.dev/icons?i=php,laravel,nodejs](https://skillicons.dev/icons?i=php,laravel,nodejs)" alt="PHP, Laravel y Node.js"/>
+<img src="https://skillicons.dev/icons?i=php,laravel,nodejs" alt="PHP, Laravel y Node.js"/>
 
-\<br/>
+<br/>
 
 **Frontend**
 
-\<img src="[https://skillicons.dev/icons?i=js,react,nextjs,tailwind](https://skillicons.dev/icons?i=js,react,nextjs,tailwind)" alt="JavaScript, React, Next.js y Tailwind CSS"/>
+<img src="https://skillicons.dev/icons?i=js,react,nextjs,tailwind" alt="JavaScript, React, Next.js y Tailwind CSS"/>
 
-\<br/>
+<br/>
 
 **Bases de datos**
 
-\<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" alt="MySQL"/>
+<img src="https://skillicons.dev/icons?i=mysql" alt="MySQL"/>
 
-\<br/>
+<br/>
 
 **Herramientas y entornos**
 
-\<img src="[https://skillicons.dev/icons?i=git,github,gitlab,postman,vscode,linux](https://skillicons.dev/icons?i=git,github,gitlab,postman,vscode,linux)" alt="Git, GitHub, GitLab, Postman, VS Code y Linux"/>
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,postman,vscode,linux" alt="Git, GitHub, GitLab, Postman, VS Code y Linux"/>
 
-\</div>
+</div>
 
 ---
 
 ## 📊 GitHub Analytics
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=LuisVillarrealLopez&show_icons=true&theme=radical&hide_border=true&bg_color=0A0A0A&title_color=F59E0B&icon_color=B91C1C&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=LuisVillarrealLopez\&show_icons=true\&theme=radical\&hide_border=true\&bg_color=0A0A0A\&title_color=F59E0B\&icon_color=B91C1C\&text_color=FFFFFF)" alt="Estadísticas de GitHub"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=LuisVillarrealLopez&show_icons=true&theme=radical&hide_border=true&bg_color=0A0A0A&title_color=F59E0B&icon_color=B91C1C&text_color=FFFFFF" alt="Estadísticas de GitHub"/>
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=LuisVillarrealLopez&layout=compact&langs_count=6&theme=radical&hide_border=true&bg_color=0A0A0A&title_color=F59E0B&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=LuisVillarrealLopez\&layout=compact\&langs_count=6\&theme=radical\&hide_border=true\&bg_color=0A0A0A\&title_color=F59E0B\&text_color=FFFFFF)" alt="Lenguajes más utilizados"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuisVillarrealLopez&layout=compact&langs_count=6&theme=radical&hide_border=true&bg_color=0A0A0A&title_color=F59E0B&text_color=FFFFFF" alt="Lenguajes más utilizados"/>
 
-\<br/>\<br/>
+  <br/><br/>
 
-\<img width="75%" src="[https://streak-stats.demolab.com?user=LuisVillarrealLopez&theme=dark&hide_border=true&background=0A0A0A&ring=F59E0B&fire=B91C1C&currStreakLabel=F59E0B](https://streak-stats.demolab.com?user=LuisVillarrealLopez\&theme=dark\&hide_border=true\&background=0A0A0A\&ring=F59E0B\&fire=B91C1C\&currStreakLabel=F59E0B)" alt="Actividad de contribuciones"/>
+  <img width="75%" src="https://streak-stats.demolab.com?user=LuisVillarrealLopez&theme=dark&hide_border=true&background=0A0A0A&ring=F59E0B&fire=B91C1C&currStreakLabel=F59E0B" alt="Actividad de contribuciones"/>
 
-\</div>
+</div>
 
 ---
 
@@ -109,7 +114,7 @@ Me gusta aprender nuevas herramientas, resolver problemas y desarrollar aplicaci
 
 **Ingeniería en Desarrollo y Gestión de Software**
 
-Universidad Tecnológica de la Selva
+Universidad Tecnológica de la Selva.
 
 `2022 – 2026` · Egresado, titulación en proceso.
 
@@ -127,18 +132,23 @@ Participación en un proyecto de investigación enfocado en el desarrollo de un 
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ## 🤝 Conectemos
 
 Estoy abierto a nuevas oportunidades, colaboraciones y proyectos que me permitan seguir creciendo profesionalmente.
 
-\<a href="mailto\:villarrealopezgely\@gmail.com">   \<img src="[https://img.shields.io/badge/Contactarme-B91C1C?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Contactarme-B91C1C?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a> \<a href="[https://github.com/LuisVillarrealLopez](https://github.com/LuisVillarrealLopez)">   \<img src="[https://img.shields.io/badge/Visita_mi_GitHub-0A0A0A?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Visita_mi_GitHub-0A0A0A?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+<a href="mailto:villarrealopezgely@gmail.com">
+  <img src="https://img.shields.io/badge/Contactarme-B91C1C?style=for-the-badge&logo=gmail&logoColor=white" alt="Contactarme"/>
+</a>
+<a href="https://github.com/LuisVillarrealLopez">
+  <img src="https://img.shields.io/badge/Visita_mi_GitHub-0A0A0A?style=for-the-badge&logo=github&logoColor=white" alt="Visita mi GitHub"/>
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:B91C1C,100:0A0A0A&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0\:B91C1C,100:0A0A0A\&height=100\&section=footer)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:B91C1C,100:0A0A0A&height=100&section=footer" width="100%" alt="Footer"/>
 
-\<sub>Construyendo, aprendiendo y mejorando una línea de código a la vez.\</sub>
+<sub>Construyendo, aprendiendo y mejorando una línea de código a la vez.</sub>
 
-\</div>
+</div>
