@@ -33,19 +33,16 @@
   <!-- Escritorio / mesa -->
   <rect x="20" y="340" width="860" height="18" rx="6" fill="url(#deskGrad)" filter="url(#shadow)"/>
   <rect x="20" y="340" width="860" height="4" rx="2" fill="#333"/>
-  <!-- Patas escritorio -->
   <rect x="60" y="358" width="20" height="55" fill="#111"/>
   <rect x="820" y="358" width="20" height="55" fill="#111"/>
 
   <!-- MONITOR CENTRAL (16:9) -->
-  <!-- Base y soporte -->
   <polygon points="400,285 500,285 515,305 385,305" fill="#161616" stroke="#2a2a2a" stroke-width="1"/>
   <rect x="438" y="240" width="24" height="48" fill="#181818"/>
-  <!-- Marco monitor -->
   <rect x="130" y="45" width="460" height="215" rx="12" fill="#0c0c0c" stroke="#B91C1C" stroke-width="2.5" filter="url(#glowRed)"/>
-  <!-- Pantalla -->
   <rect x="142" y="57" width="436" height="185" rx="6" fill="url(#screenBg)"/>
-  <!-- Barra superior tipo ventana -->
+  
+  <!-- Barra superior -->
   <rect x="142" y="57" width="436" height="22" rx="6" fill="#161010"/>
   <circle cx="158" cy="68" r="4" fill="#B91C1C"/>
   <circle cx="172" cy="68" r="4" fill="#F59E0B"/>
@@ -53,30 +50,26 @@
   <text x="560" y="71" text-anchor="end" font-family="monospace" font-size="9" fill="#666">~/perfil</text>
 
   <!-- CONTENIDO DENTRO DEL MONITOR -->
-  <!-- Nombre -->
   <text x="360" y="112" text-anchor="middle" font-family="Fira Code, monospace" font-weight="800" font-size="22" fill="#FFFFFF">
     Luis Arturo Villarreal López
     <animate attributeName="opacity" values="1;0.85;1" dur="4s" repeatCount="indefinite"/>
   </text>
 
-  <!-- Rol -->
   <text x="360" y="138" text-anchor="middle" font-family="Fira Code, monospace" font-weight="600" font-size="14" fill="#B91C1C" filter="url(#glowRed)">
     Full Stack Developer | Junior
     <animate attributeName="opacity" values="0.8;1;0.8" dur="2.5s" repeatCount="indefinite"/>
   </text>
 
-  <!-- Frase -->
   <text x="360" y="158" text-anchor="middle" font-family="Fira Code, monospace" font-style="italic" font-size="10.5" fill="#aaa">
     Disciplina, código y aprendizaje continuo.
   </text>
 
   <!-- Spotify + onda dentro del monitor -->
-  <!-- Círculo icono Spotify -->
   <circle cx="275" cy="188" r="10" fill="#1DB954"/>
   <path d="M270 185 Q275 182 280 184" stroke="#000" stroke-width="1.8" fill="none" stroke-linecap="round"/>
   <path d="M271 188 Q275 186 279 187.5" stroke="#000" stroke-width="1.5" fill="none" stroke-linecap="round"/>
   <path d="M272 191 Q275 190 278 191" stroke="#000" stroke-width="1.2" fill="none" stroke-linecap="round"/>
-  <!-- Onda de audio animada (barras) -->
+  
   <g transform="translate(295, 178)">
     <rect x="0"  y="-4" width="3" height="20" rx="1.5" fill="#F59E0B"><animate attributeName="height" values="8;22;8" dur="1.2s" repeatCount="indefinite"/></rect>
     <rect x="7"  y="-4" width="3" height="14" rx="1.5" fill="#F59E0B"><animate attributeName="height" values="14;6;14" dur="0.9s" repeatCount="indefinite"/></rect>
@@ -88,7 +81,7 @@
   </g>
   <text x="355" y="193" font-family="Fira Code, monospace" font-size="9.5" fill="#ddd">Solofican12 — Milo J</text>
 
-  <!-- Botones dentro del monitor (GitHub / Email / Spotify) -->
+  <!-- Botones dentro del monitor -->
   <g transform="translate(205, 212)">
     <rect x="0" y="0" width="85" height="20" rx="10" fill="#0A0A0A" stroke="#333" stroke-width="1"/>
     <text x="42" y="13" text-anchor="middle" font-family="monospace" font-size="9" fill="#fff">GitHub</text>
@@ -98,27 +91,22 @@
     <text x="253" y="13" text-anchor="middle" font-family="monospace" font-size="9" fill="#fff">Solofican12</text>
   </g>
 
-  <!-- Cursor parpadeante dentro del monitor -->
+  <!-- Cursor parpadeante -->
   <rect x="490" y="146" width="6" height="12" fill="#F59E0B">
     <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
   </rect>
 
-  <!-- LAPTOP GAMER A LA DERECHA (bien proporcionada) -->
-  <!-- Base elevable -->
+  <!-- LAPTOP GAMER A LA DERECHA -->
   <polygon points="620,315 850,315 865,340 605,340" fill="#181818" stroke="#2a2a2a" stroke-width="1"/>
   <rect x="610" y="328" width="250" height="6" rx="2" fill="#2c2c2c"/>
-  <!-- Soporte / brazo elevable -->
   <rect x="715" y="295" width="16" height="30" fill="#222"/>
-  <!-- Pantalla laptop -->
   <polygon points="665,200 805,200 825,295 685,295" fill="#0A0A0A" stroke="#F59E0B" stroke-width="1.5" filter="url(#glowAmber)"/>
   <polygon points="675,210 795,210 812,285 688,285" fill="#130707"/>
-  <!-- Líneas de código en laptop -->
   <rect x="695" y="220" width="60" height="5" rx="2" fill="#F59E0B" opacity="0.7"><animate attributeName="width" values="40;80;40" dur="3s" repeatCount="indefinite"/></rect>
   <rect x="695" y="232" width="80" height="5" rx="2" fill="#B91C1C" opacity="0.7"/>
   <rect x="695" y="244" width="50" height="5" rx="2" fill="#fff" opacity="0.4"/>
   <rect x="695" y="256" width="70" height="5" rx="2" fill="#F59E0B" opacity="0.5"/>
   <rect x="695" y="268" width="45" height="5" rx="2" fill="#B91C1C" opacity="0.5"/>
-  <!-- Teclado laptop -->
   <polygon points="685,295 825,295 855,322 655,322" fill="#1e1e1e" stroke="#333" stroke-width="1"/>
   <line x1="675" y1="305" x2="835" y2="305" stroke="#2a2a2a" stroke-width="1"/>
   <line x1="665" y1="315" x2="845" y2="315" stroke="#2a2a2a" stroke-width="1"/>
