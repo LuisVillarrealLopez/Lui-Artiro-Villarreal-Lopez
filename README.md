@@ -6,7 +6,9 @@
 
 <br>
 
-<img src="rain.svg" width="100%" alt="Lluvia de iconos" />
+<a href="https://open.spotify.com/search/Solofican12%20Milo%20J" target="_blank">
+  <img src="spotify-wave.png" width="420" alt="Solofican12 — Milo J" />
+</a>
 
 <p align="center">
   <i>Disciplina, código y aprendizaje continuo.</i><br>
