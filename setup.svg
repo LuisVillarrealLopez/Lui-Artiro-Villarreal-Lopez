@@ -39,13 +39,9 @@
   <rect x="818" y="350" width="22" height="60" fill="#111"/>
 
   <!-- ================= MONITOR CENTRAL (centro x=360) ================= -->
-  <!-- Base del monitor apoyada en el escritorio (y=330) -->
   <polygon points="290,330 430,330 405,312 315,312" fill="#161616" stroke="#2a2a2a" stroke-width="1.5"/>
-  <!-- Cuello centrado en x=360 -->
   <rect x="348" y="262" width="24" height="52" fill="#1a1a1a"/>
-  <!-- Marco del monitor -->
   <rect x="130" y="45" width="460" height="220" rx="12" fill="#0c0c0c" stroke="#B91C1C" stroke-width="2.5" filter="url(#glowRed)"/>
-  <!-- Pantalla -->
   <rect x="142" y="57" width="436" height="190" rx="6" fill="url(#screenBg)"/>
 
   <!-- Barra superior tipo ventana -->
@@ -89,18 +85,6 @@
       <rect x="42" y="0" width="3" height="14" rx="1.5" fill="#F59E0B"><animate attributeName="height" values="18;8;18" dur="1.5s" repeatCount="indefinite"/></rect>
     </g>
     <text x="88" y="14" font-family="Fira Code, monospace" font-size="10" fill="#ddd">Solofican12 — Milo J</text>
-  </g>
-
-  <!-- Botones dentro del monitor -->
-  <g transform="translate(192, 212)">
-    <rect x="0" y="0" width="90" height="22" rx="11" fill="#0A0A0A" stroke="#333" stroke-width="1"/>
-    <text x="45" y="14.5" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#fff">GitHub</text>
-
-    <rect x="105" y="0" width="90" height="22" rx="11" fill="#B91C1C"/>
-    <text x="150" y="14.5" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#fff">Email</text>
-
-    <rect x="210" y="0" width="126" height="22" rx="11" fill="#1DB954"/>
-    <text x="273" y="14.5" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#fff">Solofican12</text>
   </g>
 
   <!-- ================= LAPTOP GAMER (SIMÉTRICA) ================= -->
