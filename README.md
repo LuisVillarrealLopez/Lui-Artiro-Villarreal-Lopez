@@ -1,29 +1,6 @@
 <div align="center">
 
-<img src="setup.svg" width="800" alt="Setup gamer — Luis Arturo Villarreal López" />
-
-<br>
-
-<a href="https://open.spotify.com/search/Solofican12%20Milo%20J" target="_blank">
-  <img src="spotify-wave.png" width="320" alt="Solofican12 — Milo J" />
-</a>
-
-<p>
-  <i>Disciplina, código y aprendizaje continuo.</i><br/>
-  <sub>🎧 Sonando: <b>Solofican12</b> — Milo J</sub>
-</p>
-
-<p>
-  <a href="https://github.com/LuisVillarrealLopez">
-    <img src="https://img.shields.io/badge/GitHub-0A0A0A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="mailto:villarrealopezgely@gmail.com">
-    <img src="https://img.shields.io/badge/Email-B91C1C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://open.spotify.com/search/Solofican12%20Milo%20J">
-    <img src="https://img.shields.io/badge/Solofican12-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Solofican12"/>
-  </a>
-</p>
+<img src="setup.svg" width="900" alt="Setup gamer — Luis Arturo Villarreal López" />
 
 </div>
 
