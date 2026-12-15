@@ -1,0 +1,96 @@
+<svg width="800" height="280" viewBox="0 0 800 280" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="screenGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A0A0A"/>
+      <stop offset="100%" stop-color="#1A0505"/>
+    </linearGradient>
+    <linearGradient id="redGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B91C1C" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#B91C1C" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="amberGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glowRed" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="glowAmber" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Fondo ambiente oscuro y luces -->
+  <rect width="800" height="280" fill="none"/>
+  <ellipse cx="400" cy="60" rx="340" ry="90" fill="url(#redGlow)" opacity="0.35"/>
+  <ellipse cx="680" cy="150" rx="120" ry="70" fill="url(#amberGlow)" opacity="0.25"/>
+
+  <!-- Escritorio -->
+  <rect x="30" y="230" width="740" height="16" rx="5" fill="#141414"/>
+  <rect x="30" y="230" width="740" height="4" rx="2" fill="#2c2c2c"/>
+  <rect x="70" y="246" width="18" height="30" fill="#101010"/>
+  <rect x="712" y="246" width="18" height="30" fill="#101010"/>
+
+  <!-- Monitor central -->
+  <!-- Soporte y base -->
+  <rect x="365" y="185" width="70" height="12" rx="4" fill="#1b1b1b"/>
+  <rect x="388" y="165" width="24" height="22" fill="#1b1b1b"/>
+  <!-- Marco -->
+  <rect x="160" y="20" width="480" height="150" rx="12" fill="#0A0A0A" stroke="#B91C1C" stroke-width="2.5" filter="url(#glowRed)"/>
+  <!-- Pantalla -->
+  <rect x="176" y="36" width="448" height="118" rx="6" fill="url(#screenGlow)"/>
+  <!-- Línea de luz superior -->
+  <rect x="176" y="36" width="448" height="4" rx="2" fill="#F59E0B" opacity="0.35"/>
+
+  <!-- Texto animado dentro de la pantalla: Nombre -->
+  <text x="400" y="88" text-anchor="middle" font-family="Fira Code, monospace" font-weight="700" font-size="24" fill="#FFFFFF">
+    Luis Arturo Villarreal López
+    <animate attributeName="opacity" values="1;0.75;1" dur="4s" repeatCount="indefinite"/>
+  </text>
+
+  <!-- Texto animado: Rol -->
+  <text x="400" y="122" text-anchor="middle" font-family="Fira Code, monospace" font-weight="500" font-size="15" fill="#B91C1C" filter="url(#glowRed)">
+    Full Stack Developer | Junior
+    <animate attributeName="opacity" values="0.85;1;0.85" dur="3s" repeatCount="indefinite"/>
+  </text>
+
+  <!-- Línea decorativa de código -->
+  <text x="400" y="144" text-anchor="middle" font-family="Fira Code, monospace" font-size="10" fill="#F59E0B" opacity="0.65">
+    &lt;/&gt; disciplina · código · aprendizaje continuo
+  </text>
+
+  <!-- Laptop gamer a la derecha sobre base elevable -->
+  <!-- Base elevable -->
+  <polygon points="620,205 755,205 772,228 603,228" fill="#1a1a1a" stroke="#B91C1C" stroke-width="1.2"/>
+  <rect x="603" y="228" width="170" height="7" rx="2" fill="#2b2b2b"/>
+  <rect x="640" y="228" width="30" height="5" fill="#0f0f0f"/>
+  <rect x="705" y="228" width="30" height="5" fill="#0f0f0f"/>
+  <!-- Bisagra / soporte -->
+  <rect x="685" y="190" width="14" height="16" fill="#222"/>
+  <!-- Pantalla laptop -->
+  <polygon points="640,120 730,120 748,190 658,190" fill="#0A0A0A" stroke="#F59E0B" stroke-width="1.5" filter="url(#glowAmber)"/>
+  <polygon points="648,128 722,128 736,182 662,182" fill="#140606"/>
+  <!-- Líneas de código en pantalla laptop -->
+  <rect x="660" y="138" width="40" height="4" rx="2" fill="#F59E0B" opacity="0.6"/>
+  <rect x="660" y="148" width="55" height="4" rx="2" fill="#B91C1C" opacity="0.6"/>
+  <rect x="660" y="158" width="35" height="4" rx="2" fill="#ffffff" opacity="0.35"/>
+  <rect x="660" y="168" width="48" height="4" rx="2" fill="#F59E0B" opacity="0.4"/>
+  <!-- Teclado -->
+  <polygon points="658,190 748,190 772,212 624,212" fill="#1e1e1e" stroke="#333" stroke-width="1"/>
+  <!-- Teclas -->
+  <line x1="650" y1="198" x2="760" y2="198" stroke="#2f2f2f" stroke-width="1"/>
+  <line x1="640" y1="205" x2="764" y2="205" stroke="#2f2f2f" stroke-width="1"/>
+
+  <!-- Detalles ambientales: pequeños puntos de luz y base de monitor -->
+  <circle cx="182" cy="220" r="2.5" fill="#F59E0B" opacity="0.8"/>
+  <circle cx="618" cy="220" r="2.5" fill="#F59E0B" opacity="0.8"/>
+  <circle cx="400" cy="205" r="2" fill="#B91C1C" opacity="0.8"/>
+</svg>
