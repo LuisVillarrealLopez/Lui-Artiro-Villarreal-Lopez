@@ -6,6 +6,30 @@
 
 <br>
 
+<svg width="100%" height="160" viewBox="0 0 800 160" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .fall { animation: fall linear infinite; }
+      @keyframes fall {
+        0% { transform: translateY(-40px); opacity: 0; }
+        10% { opacity: 1; }
+        90% { opacity: 1; }
+        100% { transform: translateY(180px); opacity: 0; }
+      }
+    </style>
+  </defs>
+  <rect width="800" height="160" fill="#000000"/>
+  <text x="60"  y="0"  font-size="22" fill="#F59E0B" class="fall" style="animation-duration:4s; animation-delay:0s;">🎵</text>
+  <text x="140" y="0"  font-size="18" fill="#B91C1C" class="fall" style="animation-duration:5s; animation-delay:0.5s;">🎧</text>
+  <text x="220" y="0"  font-size="20" fill="#F59E0B" class="fall" style="animation-duration:3.5s; animation-delay:1s;">⭐</text>
+  <text x="300" y="0"  font-size="16" fill="#ffffff" class="fall" style="animation-duration:6s; animation-delay:1.5s;">💻</text>
+  <text x="380" y="0"  font-size="22" fill="#B91C1C" class="fall" style="animation-duration:4.5s; animation-delay:0.2s;">🎵</text>
+  <text x="460" y="0"  font-size="18" fill="#F59E0B" class="fall" style="animation-duration:5.5s; animation-delay:0.8s;">🎧</text>
+  <text x="540" y="0"  font-size="20" fill="#ffffff" class="fall" style="animation-duration:3.8s; animation-delay:1.2s;">⭐</text>
+  <text x="620" y="0"  font-size="16" fill="#B91C1C" class="fall" style="animation-duration:6.2s; animation-delay:0.4s;">💻</text>
+  <text x="700" y="0"  font-size="22" fill="#F59E0B" class="fall" style="animation-duration:4.2s; animation-delay:1.6s;">🎵</text>
+</svg>
+
 <p align="center">
   <i>Disciplina, código y aprendizaje continuo.</i><br>
   <i>🎧 Sonando: <b>Solofican12</b> — Milo J</i>
