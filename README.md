@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/LuisVillarrealLopez/Lui-Artiro-Villarreal-Lopez/main/setup-v2.svg" width="900" alt="Setup gamer — Luis Arturo Villarreal López" />
+<img src="https://raw.githubusercontent.com/LuisVillarrealLopez/Lui-Artiro-Villarreal-Lopez/main/setup.svg?v=2" width="900" alt="Setup gamer" />
 
 <br><br>
 
