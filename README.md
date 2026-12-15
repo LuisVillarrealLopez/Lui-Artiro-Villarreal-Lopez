@@ -7,7 +7,8 @@
 <br>
 
 <p align="center">
-  <i>Disciplina, código y aprendizaje continuo.</i>
+  <i>Disciplina, código y aprendizaje continuo.</i><br>
+  <i>🎧 Sonando: <b>Solofican12</b> — Milo J</i>
 </p>
 
 <p align="center">
@@ -16,6 +17,9 @@
   </a>
   <a href="mailto:villarrealopezgely@gmail.com">
     <img src="https://img.shields.io/badge/Email-B91C1C?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000" alt="Email"/>
+  </a>
+  <a href="https://open.spotify.com/search/Solofican12%20Milo%20J">
+    <img src="https://img.shields.io/badge/🎧_Solofican12-1DB954?style=for-the-badge&logo=spotify&logoColor=white&labelColor=000000" alt="Solofican12"/>
   </a>
 </p>
 
@@ -106,5 +110,6 @@ Lectura y comprensión de documentación técnica.
 </div>
 
 <p align="center">
+  <i>🎧 Solofican12 — Milo J</i><br>
   <i>Abierto a oportunidades como Desarrollador Full Stack Junior.</i>
 </p>
