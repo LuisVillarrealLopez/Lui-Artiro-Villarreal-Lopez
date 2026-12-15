@@ -103,7 +103,7 @@ Trabajo con backend en **PHP / CodeIgniter 4 / Laravel**, frontend en **Next.js 
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=LuisVillarrealLopez&bg_color=0A0A0A&color=F59E0B&line=B91C1C&point=ffffff&area=true&hide_border=true" alt="Actividad" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=LuisVillarrealLopez&bg_color=0A0A0A&color=F59E0B&line=B91C1C&point=ffffff&area=true&hide_border=true" alt="Actividad" />
 </div>
 
 ---
