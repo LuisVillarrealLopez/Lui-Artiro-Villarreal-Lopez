@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/LuisVillarrealLopez/Lui-Artiro-Villarreal-Lopez/main/setup.svg?v=2" width="900" alt="Setup gamer" />
+<img src="https://raw.githubusercontent.com/LuisVillarrealLopez/Lui-Artiro-Villarreal-Lopez/main/setup.svg?v=3" width="900" alt="Setup gamer — Luis Arturo Villarreal López" />
 
 <br><br>
 
@@ -24,12 +24,21 @@
 
 Trabajo con backend en **PHP / CodeIgniter 4 / Laravel**, frontend en **Next.js / Tailwind CSS** y bases de datos **MySQL**. Me adapto rápido a equipos y entrego estable bajo plazos ajustados.
 
-📍 Rayón, Chiapas, México  
-💼 Disponible para **remoto · híbrido · presencial (Chiapas / Sureste)**
+📍 **Ubicación:** Rayón, Chiapas, México  
+💼 **Disponibilidad:** Remoto · Híbrido · Presencial (Chiapas / Sureste)
 
 ---
 
-## Practicas de estadia
+## Ahora
+
+- 🔭 **Trabajando en:** APIs REST con CodeIgniter 4 y frontends en Next.js
+- 🌱 **Aprendiendo:** Docker y testing con PHPUnit
+- 🎧 **Escuchando:** Solofican12 — Milo J
+- 🇨🇴 **Orgulloso de:** Intercambio de investigación en Bogotá, Colombia (Programa Delfin 2025)
+
+---
+
+## Experiencia
 
 ### Desarrollador Full Stack · Useller CS Creative IT Software Solutions
 `01/2026 – 04/2026 · Guadalajara, Jalisco`
@@ -48,6 +57,18 @@ Trabajo con backend en **PHP / CodeIgniter 4 / Laravel**, frontend en **Next.js 
 - Construí interfaces con **Tailwind CSS y Livewire**.
 - Implementé operaciones **CRUD** para administrar recursos tecnológicos.
 - Configuré el entorno de desarrollo en **Pop!_OS (Linux)**.
+
+---
+
+## Proyectos destacados
+
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| **API REST — Simulador de Montacargas** | Backend en CodeIgniter 4 que recibe datos de un simulador en Unity + frontend Next.js para consulta. | `PHP` `CodeIgniter 4` `MySQL` `Next.js` |
+| **Sistema de Inventario TI** | Gestión y control de inventario del área de TI con CRUD de recursos tecnológicos. | `Laravel` `Node.js` `Tailwind` `Livewire` |
+| **Videojuego VR — Migración y Discriminación** | Proyecto de investigación (Delfin) en realidad virtual sobre migración venezolana. | `Unity` `VR` `C#` |
+
+> 🔗 *Próximamente enlaces a repositorios públicos. Si quieres ver el código o una demo, escríbeme.*
 
 ---
 
@@ -81,6 +102,10 @@ Trabajo con backend en **PHP / CodeIgniter 4 / Laravel**, frontend en **Next.js 
   <img src="https://streak-stats.demolab.com?user=LuisVillarrealLopez&theme=dark&hide_border=true&background=0A0A0A&ring=F59E0B&fire=B91C1C&currStreakLabel=F59E0B&sideLabels=ffffff&dates=ffffff" alt="Racha" />
 </div>
 
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=LuisVillarrealLopez&bg_color=0A0A0A&color=F59E0B&line=B91C1C&point=ffffff&area=true&hide_border=true" alt="Actividad" />
+</div>
+
 ---
 
 ## Formación
@@ -102,7 +127,12 @@ Lectura y comprensión de documentación técnica.
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:B91C1C,100:0A0A0A&height=100&section=footer" width="100%" />
 </div>
 
+## ¿Trabajamos juntos?
+
+Estoy disponible para roles **Full Stack Junior** (remoto o híbrido).  
+📩 [Escríbeme](mailto:villarrealopezgely@gmail.com) · 🔗 [GitHub](https://github.com/LuisVillarrealLopez)
+
 <p align="center">
   <sub>🎧 Solofican12 — Milo J</sub><br/>
-  <i>Abierto a oportunidades como Desarrollador Full Stack Junior.</i>
+  <i>Disciplina, código y aprendizaje continuo.</i>
 </p>
