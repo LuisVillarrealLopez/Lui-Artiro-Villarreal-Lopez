@@ -26,50 +26,54 @@
     </filter>
   </defs>
 
-  <!-- Fondo ambiental -->
+  <!-- Fondo transparente -->
   <rect width="900" height="420" fill="none"/>
-  <ellipse cx="450" cy="100" rx="360" ry="120" fill="url(#redGlow)" opacity="0.6"/>
 
-  <!-- Escritorio / mesa -->
+  <!-- Luz ambiental roja -->
+  <ellipse cx="450" cy="120" rx="360" ry="120" fill="url(#redGlow)" opacity="0.6"/>
+
+  <!-- Escritorio -->
   <rect x="20" y="340" width="860" height="18" rx="6" fill="url(#deskGrad)" filter="url(#shadow)"/>
   <rect x="20" y="340" width="860" height="4" rx="2" fill="#333"/>
   <rect x="60" y="358" width="20" height="55" fill="#111"/>
   <rect x="820" y="358" width="20" height="55" fill="#111"/>
 
-  <!-- MONITOR CENTRAL (16:9) -->
+  <!-- MONITOR CENTRAL -->
   <polygon points="400,285 500,285 515,305 385,305" fill="#161616" stroke="#2a2a2a" stroke-width="1"/>
   <rect x="438" y="240" width="24" height="48" fill="#181818"/>
   <rect x="130" y="45" width="460" height="215" rx="12" fill="#0c0c0c" stroke="#B91C1C" stroke-width="2.5" filter="url(#glowRed)"/>
   <rect x="142" y="57" width="436" height="185" rx="6" fill="url(#screenBg)"/>
-  
-  <!-- Barra superior -->
+
+  <!-- Barra superior monitor -->
   <rect x="142" y="57" width="436" height="22" rx="6" fill="#161010"/>
   <circle cx="158" cy="68" r="4" fill="#B91C1C"/>
   <circle cx="172" cy="68" r="4" fill="#F59E0B"/>
   <circle cx="186" cy="68" r="4" fill="#444"/>
   <text x="560" y="71" text-anchor="end" font-family="monospace" font-size="9" fill="#666">~/perfil</text>
 
-  <!-- CONTENIDO DENTRO DEL MONITOR -->
+  <!-- Nombre -->
   <text x="360" y="112" text-anchor="middle" font-family="Fira Code, monospace" font-weight="800" font-size="22" fill="#FFFFFF">
     Luis Arturo Villarreal López
     <animate attributeName="opacity" values="1;0.85;1" dur="4s" repeatCount="indefinite"/>
   </text>
 
+  <!-- Rol -->
   <text x="360" y="138" text-anchor="middle" font-family="Fira Code, monospace" font-weight="600" font-size="14" fill="#B91C1C" filter="url(#glowRed)">
     Full Stack Developer | Junior
     <animate attributeName="opacity" values="0.8;1;0.8" dur="2.5s" repeatCount="indefinite"/>
   </text>
 
+  <!-- Frase -->
   <text x="360" y="158" text-anchor="middle" font-family="Fira Code, monospace" font-style="italic" font-size="10.5" fill="#aaa">
     Disciplina, código y aprendizaje continuo.
   </text>
 
-  <!-- Spotify + onda dentro del monitor -->
+  <!-- Spotify + onda animada -->
   <circle cx="275" cy="188" r="10" fill="#1DB954"/>
   <path d="M270 185 Q275 182 280 184" stroke="#000" stroke-width="1.8" fill="none" stroke-linecap="round"/>
   <path d="M271 188 Q275 186 279 187.5" stroke="#000" stroke-width="1.5" fill="none" stroke-linecap="round"/>
   <path d="M272 191 Q275 190 278 191" stroke="#000" stroke-width="1.2" fill="none" stroke-linecap="round"/>
-  
+
   <g transform="translate(295, 178)">
     <rect x="0"  y="-4" width="3" height="20" rx="1.5" fill="#F59E0B"><animate attributeName="height" values="8;22;8" dur="1.2s" repeatCount="indefinite"/></rect>
     <rect x="7"  y="-4" width="3" height="14" rx="1.5" fill="#F59E0B"><animate attributeName="height" values="14;6;14" dur="0.9s" repeatCount="indefinite"/></rect>
@@ -96,7 +100,7 @@
     <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
   </rect>
 
-  <!-- LAPTOP GAMER A LA DERECHA -->
+  <!-- LAPTOP GAMER -->
   <polygon points="620,315 850,315 865,340 605,340" fill="#181818" stroke="#2a2a2a" stroke-width="1"/>
   <rect x="610" y="328" width="250" height="6" rx="2" fill="#2c2c2c"/>
   <rect x="715" y="295" width="16" height="30" fill="#222"/>
