@@ -1,6 +1,6 @@
  <div align="center">
 
-  <img src="[https://raw.githubusercontent.com/LuisVillarrealLopez/Lui-Arturo-Villarreal-Lopez/main/setup.svg?v=4](https://raw.githubusercontent.com/LuisVillarrealLopez/Lui-Artiro-Villarreal-Lopez/main/setup.svg)" width="100%" alt="Setup de desarrollo de Luis Arturo Villarreal López" />
+   <img src="https://raw.githubusercontent.com/LuisVillarrealLopez/Lui-Artiro-Villarreal-Lopez/main/setup.svg" width="100%" alt="Setup de desarrollo de Luis Arturo Villarreal López" />
 
   <br/>
 
