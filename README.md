@@ -73,27 +73,6 @@ He trabajado en entornos profesionales desarrollando backend con **PHP/CodeIgnit
 
 ---
 
-## <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg> Proyectos
-
-> ⚠️ **Reemplaza los enlaces por tus repos reales.** Si aún no tienes repos públicos, crea 2–3 y luego actualiza esta sección.
-
-**API REST — Simulador de Montacargas (Unity → Backend)**  
-API REST en PHP/CodeIgniter 4 que recibe y almacena datos de un simulador en Unity, con frontend en Next.js para consulta.  
-`PHP` `CodeIgniter 4` `MySQL` `Next.js` `REST API`  
-🔗 [Ver repositorio](https://github.com/LuisVillarrealLopez/REEMPLAZA-ESTE-REPO)
-
-**Sistema de Inventario TI**  
-Sistema web para gestión y control de inventario del área de TI, con CRUD de recursos tecnológicos.  
-`Laravel` `Node.js` `Tailwind CSS` `Livewire` `MySQL`  
-🔗 [Ver repositorio](https://github.com/LuisVillarrealLopez/REEMPLAZA-ESTE-REPO)
-
-**Videojuego VR — Migración y Discriminación**  
-Proyecto de investigación (Programa Delfin) desarrollado en realidad virtual.  
-`Unity` `VR` `C#`  
-🔗 [Ver repositorio](https://github.com/LuisVillarrealLopez/REEMPLAZA-ESTE-REPO)
-
----
-
 ## <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg> Estadísticas de GitHub
 
 <div align="center">
