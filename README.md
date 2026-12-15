@@ -1,157 +1,144 @@
-<div align="center">
+&#x20;\<div align="center">
 
-<img src="https://raw.githubusercontent.com/LuisVillarrealLopez/Lui-Artiro-Villarreal-Lopez/main/setup.svg?v=4" width="900" alt="Setup gamer — Luis Arturo Villarreal López" />
+\<img src="[https://raw.githubusercontent.com/LuisVillarrealLopez/Lui-Artiro-Villarreal-Lopez/main/setup.svg?v=4](https://raw.githubusercontent.com/LuisVillarrealLopez/Lui-Artiro-Villarreal-Lopez/main/setup.svg?v=4)" width="100%" alt="Setup de desarrollo de Luis Arturo Villarreal López" />
 
-<br/>
+\<br/>
 
-<a href="https://github.com/LuisVillarrealLopez">
-  <img src="https://img.shields.io/badge/GitHub-0A0A0A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>&nbsp;
-<a href="mailto:villarrealopezgely@gmail.com">
-  <img src="https://img.shields.io/badge/Email-B91C1C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>&nbsp;
-<a href="https://open.spotify.com/search/Solofican12%20Milo%20J">
-  <img src="https://img.shields.io/badge/Solofican12-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Solofican12"/>
-</a>
+\<a href="[https://github.com/LuisVillarrealLopez](https://github.com/LuisVillarrealLopez)">   \<img src="[https://img.shields.io/badge/GitHub-0A0A0A?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-0A0A0A?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/> \</a> \<a href="mailto\:villarrealopezgely\@gmail.com">   \<img src="[https://img.shields.io/badge/Email-B91C1C?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-B91C1C?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/> \</a>
 
-<br/><br/>
+\<br/>\<br/>
 
-> *"Disciplina, código y aprendizaje continuo."*
+### Full Stack Developer Junior
 
-</div>
+*Disciplina, código y aprendizaje continuo.*
+
+\</div>
 
 ---
 
-## <img src="https://img.shields.io/badge/-Sobre_mí-B91C1C?style=flat-square" alt="Sobre mí" />
+## 👨‍💻 Sobre mí
 
-**Full Stack Developer Junior** enfocado en construir aplicaciones web limpias, APIs REST y experiencias funcionales. Egresado de **Ingeniería en Desarrollo y Gestión de Software** (Universidad Tecnológica de la Selva), en proceso de titulación.
+Soy **Desarrollador Full Stack Junior**, egresado de Ingeniería en Desarrollo y Gestión de Software por la Universidad Tecnológica de la Selva.
 
-Trabajo con **PHP / CodeIgniter 4 / Laravel**, **Next.js / Tailwind CSS** y **MySQL**, adaptándome rápido a equipos y manteniendo entregas estables bajo plazos ajustados.
+Me interesa desarrollar soluciones tecnológicas mediante aplicaciones web, APIs REST y sistemas de gestión. Tengo experiencia trabajando con tecnologías backend y frontend, bases de datos relacionales e integración de servicios.
 
-| 📍 Ubicación | 💼 Disponibilidad |
-| :--- | :--- |
-| Rayón, Chiapas, México | Remoto · Híbrido · Presencial (Chiapas / Sureste) |
+Me gusta aprender nuevas herramientas, resolver problemas y desarrollar aplicaciones que aporten soluciones reales.
 
----
-
-## <img src="https://img.shields.io/badge/-Ahora-F59E0B?style=flat-square" alt="Ahora" />
-
-- 🔭 **Trabajando en:** APIs REST con CodeIgniter 4 y frontends en Next.js
-- 🌱 **Aprendiendo:** Docker y testing con PHPUnit
-- 🎧 **Escuchando:** Solofican12 — Milo J
-- 🇨🇴 **Orgulloso de:** Intercambio de investigación en Bogotá, Colombia (Programa Delfin 2025)
+- 📍 Rayón, Chiapas, México.
+- 💼 Disponible para oportunidades laborales Junior.
+- 🌐 Modalidad remota, híbrida o presencial.
+- 🎯 Interés profesional: Backend, Full Stack y desarrollo de APIs.
 
 ---
 
-## <img src="https://img.shields.io/badge/-Experiencia-B91C1C?style=flat-square" alt="Experiencia" />
+## 💼 Experiencia profesional
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### Desarrollador Full Stack
 
-**Desarrollador Full Stack**  
-*Useller CS Creative IT Software Solutions*  
-`01/2026 – 04/2026 · Guadalajara, Jalisco`
+**Useller CS Creative IT Software Solutions**
 
-- API REST con **PHP y CodeIgniter 4** para simulador de montacargas en Unity.
-- Lógica backend y almacenamiento en **MySQL**.
-- Frontend en **Next.js y JavaScript** con arquitectura modular.
-- Integración Unity ↔ backend ↔ frontend bajo plazos ajustados.
+`Enero 2026 – Abril 2026` · Guadalajara, Jalisco.
 
-</td>
-<td width="50%" valign="top">
+- Desarrollo de una API REST utilizando **PHP y CodeIgniter 4**.
+- Implementación de lógica backend y gestión de información con **MySQL**.
+- Desarrollo de interfaces web con **Next.js y JavaScript**.
+- Integración de servicios entre Unity, backend y frontend.
+- Organización del código mediante una arquitectura modular.
 
-**Desarrollador Full Stack**  
-*GIM — Grupo Inmobiliario Monterrey*  
-`04/2024 – 08/2024 · Monterrey, Nuevo León`
+### Desarrollador Full Stack
 
-- Sistema web de **gestión y control de inventario TI**.
-- Backend con **Laravel y Node.js**.
-- Interfaces con **Tailwind CSS y Livewire**.
-- Operaciones **CRUD** y entorno en **Pop!_OS (Linux)**.
+**GIM — Grupo Inmobiliario Monterrey**
 
-</td>
-</tr>
-</table>
+`Abril 2024 – Agosto 2024` · Monterrey, Nuevo León.
+
+- Desarrollo de un sistema web para la gestión y control de inventario del área de TI.
+- Implementación de operaciones CRUD utilizando **Laravel**.
+- Desarrollo de interfaces con **Tailwind CSS y Livewire**.
+- Desarrollo de servicios backend utilizando **Node.js**.
+- Trabajo en entorno Linux con **Pop!\_OS**.
 
 ---
 
-## <img src="https://img.shields.io/badge/-Proyectos_destacados-F59E0B?style=flat-square" alt="Proyectos" />
+## 🛠️ Tecnologías y herramientas
 
-| Proyecto | Descripción | Stack |
-| :--- | :--- | :--- |
-| **API REST — Simulador de Montacargas** | Backend CodeIgniter 4 + Unity + frontend Next.js | `PHP` `CI4` `MySQL` `Next.js` |
-| **Sistema de Inventario TI** | Gestión de inventario del área de TI con CRUD completo | `Laravel` `Node.js` `Tailwind` `Livewire` |
-| **Videojuego VR — Migración y Discriminación** | Investigación (Delfin) en realidad virtual | `Unity` `VR` `C#` |
+\<div align="center">
 
-> 🔗 *Enlaces a repositorios públicos próximamente. Si quieres ver código o demo, escríbeme.*
+**Backend**
 
----
+\<img src="[https://skillicons.dev/icons?i=php,laravel,nodejs](https://skillicons.dev/icons?i=php,laravel,nodejs)" alt="PHP, Laravel y Node.js"/>
 
-## <img src="https://img.shields.io/badge/-Stack-B91C1C?style=flat-square" alt="Stack" />
+\<br/>
 
-<div align="center">
+**Frontend**
 
-**Backend**  
-<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,codeigniter" width="210" alt="Backend" />
+\<img src="[https://skillicons.dev/icons?i=js,react,nextjs,tailwind](https://skillicons.dev/icons?i=js,react,nextjs,tailwind)" alt="JavaScript, React, Next.js y Tailwind CSS"/>
 
-**Frontend**  
-<img src="https://skillicons.dev/icons?i=js,react,nextjs,tailwind,livewire" width="250" alt="Frontend" />
+\<br/>
 
-**Móvil · Bases de datos**  
-<img src="https://skillicons.dev/icons?i=flutter,kotlin,firebase,mysql,postgres" width="240" alt="Móvil y DB" />
+**Bases de datos**
 
-**Herramientas**  
-<img src="https://skillicons.dev/icons?i=git,github,gitlab,postman,vscode,linux,vercel" width="290" alt="Herramientas" />
+\<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" alt="MySQL"/>
 
-</div>
+\<br/>
+
+**Herramientas y entornos**
+
+\<img src="[https://skillicons.dev/icons?i=git,github,gitlab,postman,vscode,linux](https://skillicons.dev/icons?i=git,github,gitlab,postman,vscode,linux)" alt="Git, GitHub, GitLab, Postman, VS Code y Linux"/>
+
+\</div>
 
 ---
 
-## <img src="https://img.shields.io/badge/-GitHub_Stats-F59E0B?style=flat-square" alt="GitHub Stats" />
+## 📊 GitHub Analytics
 
-<div align="center">
+\<div align="center">
 
-<img height="160em" src="https://github-readme-stats.vercel.app/api?username=LuisVillarrealLopez&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true&bg_color=0A0A0A&title_color=F59E0B&icon_color=B91C1C&text_color=ffffff" alt="Estadísticas" />
-<img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuisVillarrealLopez&layout=compact&langs_count=8&theme=radical&hide_border=true&bg_color=0A0A0A&title_color=F59E0B&text_color=ffffff" alt="Lenguajes" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=LuisVillarrealLopez&show_icons=true&theme=radical&hide_border=true&bg_color=0A0A0A&title_color=F59E0B&icon_color=B91C1C&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=LuisVillarrealLopez\&show_icons=true\&theme=radical\&hide_border=true\&bg_color=0A0A0A\&title_color=F59E0B\&icon_color=B91C1C\&text_color=FFFFFF)" alt="Estadísticas de GitHub"/>
 
-<br/>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=LuisVillarrealLopez&layout=compact&langs_count=6&theme=radical&hide_border=true&bg_color=0A0A0A&title_color=F59E0B&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=LuisVillarrealLopez\&layout=compact\&langs_count=6\&theme=radical\&hide_border=true\&bg_color=0A0A0A\&title_color=F59E0B\&text_color=FFFFFF)" alt="Lenguajes más utilizados"/>
 
-<img src="https://streak-stats.demolab.com?user=LuisVillarrealLopez&theme=dark&hide_border=true&background=0A0A0A&ring=F59E0B&fire=B91C1C&currStreakLabel=F59E0B&sideLabels=ffffff&dates=ffffff" alt="Racha" />
+\<br/>\<br/>
 
-<br/>
+\<img width="75%" src="[https://streak-stats.demolab.com?user=LuisVillarrealLopez&theme=dark&hide_border=true&background=0A0A0A&ring=F59E0B&fire=B91C1C&currStreakLabel=F59E0B](https://streak-stats.demolab.com?user=LuisVillarrealLopez\&theme=dark\&hide_border=true\&background=0A0A0A\&ring=F59E0B\&fire=B91C1C\&currStreakLabel=F59E0B)" alt="Actividad de contribuciones"/>
 
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=LuisVillarrealLopez&bg_color=0A0A0A&color=F59E0B&line=B91C1C&point=ffffff&area=true&hide_border=true" alt="Actividad" />
-
-</div>
+\</div>
 
 ---
 
-## <img src="https://img.shields.io/badge/-Formación-B91C1C?style=flat-square" alt="Formación" />
+## 🎓 Formación académica
 
-**Ingeniería en Desarrollo y Gestión de Software**  
-Universidad Tecnológica de la Selva · `2022 – 2026`  
-Egresado, titulación en proceso.
+**Ingeniería en Desarrollo y Gestión de Software**
 
-**Programa Delfin — Intercambio de Investigación**  
-Fundación Universitaria Konrad Lorenz · Bogotá, Colombia · `2025`  
-Desarrollo de un videojuego en realidad virtual enfocado en migración venezolana y discriminación.
+Universidad Tecnológica de la Selva
 
-**Inglés técnico** · `2025`  
-Lectura y comprensión de documentación técnica.
+`2022 – 2026` · Egresado, titulación en proceso.
+
+**Programa Delfín — Intercambio de investigación**
+
+Fundación Universitaria Konrad Lorenz · Bogotá, Colombia.
+
+`2025`
+
+Participación en un proyecto de investigación enfocado en el desarrollo de un videojuego en realidad virtual relacionado con la migración venezolana y la discriminación.
+
+**Inglés técnico**
+
+`2025` · Lectura y comprensión de documentación técnica.
 
 ---
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:B91C1C,100:0A0A0A&height=100&section=footer" width="100%" />
-</div>
+\<div align="center">
 
-<div align="center">
+## 🤝 Conectemos
 
-### ¿Trabajamos juntos?
-Disponible para roles **Full Stack Junior** (remoto o híbrido).  
-📩 [Escríbeme](mailto:villarrealopezgely@gmail.com) · 🔗 [GitHub](https://github.com/LuisVillarrealLopez)
+Estoy abierto a nuevas oportunidades, colaboraciones y proyectos que me permitan seguir creciendo profesionalmente.
 
-<sub>🎧 Solofican12 — Milo J</sub>
+\<a href="mailto\:villarrealopezgely\@gmail.com">   \<img src="[https://img.shields.io/badge/Contactarme-B91C1C?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Contactarme-B91C1C?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a> \<a href="[https://github.com/LuisVillarrealLopez](https://github.com/LuisVillarrealLopez)">   \<img src="[https://img.shields.io/badge/Visita_mi_GitHub-0A0A0A?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Visita_mi_GitHub-0A0A0A?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
 
-</div>
+\<br/>\<br/>
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:B91C1C,100:0A0A0A&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0\:B91C1C,100:0A0A0A\&height=100\&section=footer)" width="100%" />
+
+\<sub>Construyendo, aprendiendo y mejorando una línea de código a la vez.\</sub>
+
+\</div>
